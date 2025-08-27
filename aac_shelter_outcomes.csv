@@ -1,0 +1,605 @@
+age_upon_outcome,animal_id,animal_type,breed,color,date_of_birth,datetime,monthyear,name,outcome_subtype,outcome_type
+2 weeks,A684346,Cat,Domestic Shorthair Mix,Orange Tabby,2014-07-07T00:00:00,2014-07-22T16:04:00,2014-07-22T16:04:00,,Partner,Transfer
+1 year,A666430,Dog,Beagle Mix,White/Brown,2012-11-06T00:00:00,2013-11-07T11:47:00,2013-11-07T11:47:00,Lucy,Partner,Transfer
+3 years,A624436,Dog,Parson Russell Terrier/Chihuahua Shorthair,White/Brown,2010-10-13T00:00:00,2014-04-01T19:16:00,2014-04-01T19:16:00,Chico,,Return to Owner
+14 years,A562649,Dog,Border Collie Mix,White/Tricolor,2000-03-20T00:00:00,2014-03-20T18:37:00,2014-03-20T18:37:00,,Suffering,Euthanasia
+2 years,A673137,Other,Rat,Black/White,2012-02-19T00:00:00,2014-02-20T14:49:00,2014-02-20T14:49:00,,Partner,Transfer
+1 year,A688904,Dog,German Shepherd Mix,Tan/White,2013-09-26T00:00:00,2014-12-04T17:22:00,2014-12-04T17:22:00,*Flicker,Partner,Transfer
+2 years,A686842,Dog,Staffordshire,Fawn/White,2012-08-27T00:00:00,2014-09-07T15:49:00,2014-09-07T15:49:00,*Herman,Aggressive,Euthanasia
+2 months,A691706,Cat,Domestic Longhair Mix,Brown Tabby,2014-10-01T00:00:00,2014-12-13T14:16:00,2014-12-13T14:16:00,Lucy,Foster,Adoption
+1 year,A668644,Dog,Chihuahua Shorthair Mix,White/Tan,2012-06-06T00:00:00,2014-02-11T15:41:00,2014-02-11T15:41:00,Chuck,Foster,Adoption
+6 years,A685249,Dog,Catahoula/Labrador Retriever,Red,2008-08-04T00:00:00,2014-08-04T18:20:00,2014-08-04T18:20:00,Booger,Suffering,Euthanasia
+1 year,A667028,Cat,Domestic Shorthair Mix,Orange Tabby,2012-11-11T00:00:00,2013-11-30T17:43:00,2013-11-30T17:43:00,*Mike,,Adoption
+5 years,A688773,Dog,Shih Tzu Mix,White/Brown,2009-09-23T00:00:00,2014-09-24T16:46:00,2014-09-24T16:46:00,Chubs,,Return to Owner
+2 months,A675362,Dog,Labrador Retriever Mix,Cream,2014-01-11T00:00:00,2014-03-29T19:29:00,2014-03-29T19:29:00,,Partner,Transfer
+2 years,A672190,Cat,Domestic Shorthair Mix,Brown Tabby,2012-02-05T00:00:00,2014-05-13T10:15:00,2014-05-13T10:15:00,*Magnolia,Foster,Adoption
+2 months,A687138,Cat,Domestic Shorthair Mix,White/Black,2014-08-06T00:00:00,2014-10-13T17:05:00,2014-10-13T17:05:00,*Winston,,Adoption
+5 months,A662261,Cat,Domestic Medium Hair Mix,Black/White,2013-07-24T00:00:00,2013-12-24T12:55:00,2013-12-24T12:55:00,*Kim,Partner,Transfer
+5 years,A670525,Dog,Dachshund Mix,Black/Brown,2009-01-09T00:00:00,2014-01-20T14:25:00,2014-01-20T14:25:00,*George,Partner,Transfer
+4 years,A646578,Dog,Labrador Retriever Mix,Red/Brown,2010-01-26T00:00:00,2014-11-25T13:29:00,2014-11-25T13:29:00,Sonny,,Adoption
+3 months,A665799,Cat,Domestic Shorthair Mix,Orange Tabby,2013-07-23T00:00:00,2013-11-01T19:24:00,2013-11-01T19:24:00,*Alley,,Adoption
+2 years,A673438,Cat,Domestic Shorthair Mix,Brown Tabby,2012-02-24T00:00:00,2014-02-26T15:12:00,2014-02-26T15:12:00,,SCRP,Transfer
+1 month,A669140,Cat,Domestic Shorthair Mix,Orange Tabby,2013-10-24T00:00:00,2013-12-18T16:14:00,2013-12-18T16:14:00,*Martin,Partner,Transfer
+9 years,A552202,Dog,Pit Bull Mix,White/Tan,2005-08-14T00:00:00,2014-11-30T16:48:00,2014-11-30T16:48:00,Delores,Suffering,Euthanasia
+2 years,A675373,Dog,American Bulldog Mix,White/Brown Brindle,2012-03-26T00:00:00,2014-06-07T14:02:00,2014-06-07T14:02:00,Guzi,,Return to Owner
+9 years,A687494,Dog,Chihuahua Shorthair Mix,Brown,2005-09-05T00:00:00,2014-09-13T15:24:00,2014-09-13T15:24:00,Vince,,Return to Owner
+8 years,A669576,Cat,Domestic Shorthair Mix,Brown Tabby/White,2005-12-23T00:00:00,2013-12-24T16:29:00,2013-12-24T16:29:00,,Suffering,Euthanasia
+6 months,A673284,Other,Hamster Mix,Gray/Brown,2013-08-21T00:00:00,2014-02-22T11:10:00,2014-02-22T11:10:00,,Partner,Transfer
+8 months,A684123,Dog,Border Collie Mix,Black/White,2013-11-19T00:00:00,2014-07-23T18:33:00,2014-07-23T18:33:00,Ruby,,Adoption
+1 year,A681482,Dog,Chihuahua Shorthair/Dachshund,Tricolor,2013-06-17T00:00:00,2014-06-26T12:26:00,2014-06-26T12:26:00,Chumino,Partner,Transfer
+3 weeks,A685582,Cat,Domestic Shorthair Mix,Black/White,2014-07-18T00:00:00,2014-08-09T15:58:00,2014-08-09T15:58:00,,Partner,Transfer
+4 weeks,A664633,Other,Raccoon,Brown/Black,2013-09-06T00:00:00,2013-10-06T17:41:00,2013-10-06T17:41:00,,,Euthanasia
+4 years,A681449,Dog,Dogo Argentino Mix,White/Brown,2010-06-16T00:00:00,2014-07-02T19:01:00,2014-07-02T19:01:00,Buster,,Return to Owner
+10 years,A684998,Cat,Domestic Shorthair Mix,Black/White,2004-08-25T00:00:00,2014-10-05T16:12:00,2014-10-05T16:12:00,Tiki,,Adoption
+2 months,A664486,Cat,Domestic Shorthair Mix,Orange Tabby,2013-08-04T00:00:00,2013-10-09T18:46:00,2013-10-09T18:46:00,*Taylor,Partner,Transfer
+3 weeks,A689192,Cat,Domestic Shorthair Mix,Blue Tabby/White,2014-09-08T00:00:00,2014-09-30T15:08:00,2014-09-30T15:08:00,,Suffering,Euthanasia
+1 year,A693898,Dog,Flat Coat Retriever Mix,Black/White,2013-06-16T00:00:00,2014-12-21T17:18:00,2014-12-21T17:18:00,*Raleigh,,Adoption
+8 years,A665019,Cat,Domestic Shorthair Mix,Torbie,2005-10-12T00:00:00,2013-12-05T15:30:00,2013-12-05T15:30:00,*Amber,,Adoption
+4 weeks,A684110,Cat,Domestic Shorthair Mix,Orange Tabby/White,2014-06-19T00:00:00,2014-07-19T14:55:00,2014-07-19T14:55:00,,Suffering,Euthanasia
+2 months,A665719,Dog,Chihuahua Longhair Mix,Tan,2013-08-21T00:00:00,2013-11-03T17:15:00,2013-11-03T17:15:00,,,Adoption
+3 years,A677014,Cat,Domestic Shorthair Mix,Blue/White,2011-04-18T00:00:00,2014-06-16T12:42:00,2014-06-16T12:42:00,Jenny,Partner,Transfer
+1 year,A672839,Dog,Dachshund Mix,Brown/White,2012-08-17T00:00:00,2014-02-22T18:22:00,2014-02-22T18:22:00,,Partner,Transfer
+3 months,A677959,Cat,Domestic Shorthair Mix,Blue Tabby,2014-04-01T00:00:00,2014-07-12T11:36:00,2014-07-12T11:36:00,,Foster,Adoption
+3 years,A667121,Dog,Scottish Terrier Mix,Black/White,2010-11-12T00:00:00,2013-12-22T18:09:00,2013-12-22T18:09:00,Rockstar,,Return to Owner
+2 months,A680473,Cat,Domestic Shorthair Mix,Brown Tabby,2014-04-26T00:00:00,2014-07-12T12:24:00,2014-07-12T12:24:00,*Libby,Foster,Adoption
+2 months,A690900,Cat,Domestic Shorthair Mix,Orange Tabby/White,2014-09-12T00:00:00,2014-11-22T13:23:00,2014-11-22T13:23:00,Rainy,,Adoption
+11 months,A650344,Dog,Boxer/Pit Bull,Brown/White,2013-01-27T00:00:00,2014-01-20T17:21:00,2014-01-20T17:21:00,Trixi,,Adoption
+8 months,A674808,Dog,Pit Bull Mix,White/Blue,2013-07-09T00:00:00,2014-03-19T16:17:00,2014-03-19T16:17:00,Rocko,,Return to Owner
+1 year,A675177,Dog,Labrador Retriever Mix,Black,2013-03-24T00:00:00,2014-04-28T11:32:00,2014-04-28T11:32:00,*Drake,,Adoption
+5 months,A664437,Cat,Domestic Shorthair Mix,Orange Tabby/White,2013-05-03T00:00:00,2013-10-03T15:33:00,2013-10-03T15:33:00,,SCRP,Transfer
+4 years,A580635,Dog,Boxer/Labrador Retriever,Black/White,2010-01-02T00:00:00,2014-12-01T12:47:00,2014-12-01T12:47:00,Deuce,Partner,Transfer
+10 months,A683017,Dog,Chihuahua Shorthair/Cardigan Welsh Corgi,Tan/White,2013-09-05T00:00:00,2014-07-10T17:16:00,2014-07-10T17:16:00,,,Adoption
+2 years,A691498,Dog,Australian Shepherd Mix,Tricolor,2012-11-05T00:00:00,2014-11-09T17:43:00,2014-11-09T17:43:00,Luna,,Adoption
+1 year,A688607,Dog,Labrador Retriever,Black,2013-09-21T00:00:00,2014-10-11T17:56:00,2014-10-11T17:56:00,Zeus,,Adoption
+2 years,A665667,Dog,Shiba Inu Mix,Red/Cream,2011-10-21T00:00:00,2013-10-28T15:34:00,2013-10-28T15:34:00,,Partner,Transfer
+2 months,A678589,Dog,German Shepherd/Pembroke Welsh Corgi,Tricolor/Brown,2014-03-02T00:00:00,2014-05-17T12:12:00,2014-05-17T12:12:00,,,Adoption
+4 years,A690027,Dog,Boxer Mix,Tricolor,2010-10-13T00:00:00,2014-10-18T13:41:00,2014-10-18T13:41:00,Harley,,Return to Owner
+3 years,A683956,Cat,Domestic Shorthair Mix,Orange Tabby,2011-07-17T00:00:00,2014-07-27T16:19:00,2014-07-27T16:19:00,,,Adoption
+2 months,A664490,Dog,Labrador Retriever Mix,Black,2013-08-28T00:00:00,2013-11-01T08:45:00,2013-11-01T08:45:00,*Nikko,Foster,Adoption
+3 years,A690029,Cat,Domestic Shorthair Mix,Silver Tabby,2011-10-13T00:00:00,2014-10-14T09:00:00,2014-10-14T09:00:00,,SCRP,Transfer
+2 years,A666941,Dog,Pit Bull Mix,White,2011-11-09T00:00:00,2014-04-25T15:55:00,2014-04-25T15:55:00,*Pearl,Partner,Transfer
+15 years,A678260,Cat,Domestic Shorthair Mix,Blue Tabby,1999-05-06T00:00:00,2014-05-14T15:30:00,2014-05-14T15:30:00,,Partner,Transfer
+1 month,A679240,Dog,Beagle/Pug,White/Brown,2014-03-26T00:00:00,2014-05-24T17:03:00,2014-05-24T17:03:00,*Jude,Foster,Adoption
+1 year,A672918,Cat,Domestic Shorthair Mix,Brown Tabby,2012-08-18T00:00:00,2014-03-21T15:40:00,2014-03-21T15:40:00,*Trinity,,Adoption
+3 years,A688771,Other,Bat Mix,Brown,2011-09-23T00:00:00,2014-09-23T15:09:00,2014-09-23T15:09:00,,Suffering,Euthanasia
+3 weeks,A681990,Cat,Domestic Shorthair Mix,Brown Tabby,2014-05-31T00:00:00,2014-06-22T15:11:00,2014-06-22T15:11:00,,Partner,Transfer
+4 weeks,A683735,Cat,Domestic Shorthair Mix,Black,2014-06-23T00:00:00,2014-07-25T16:47:00,2014-07-25T16:47:00,,Partner,Transfer
+9 years,A515757,Dog,Labrador Retriever,Black,2004-07-20T00:00:00,2013-11-11T10:53:00,2013-11-11T10:53:00,Simba,,Return to Owner
+2 weeks,A685607,Cat,Siamese Mix,Flame Point,2014-07-25T00:00:00,2014-08-09T18:28:00,2014-08-09T18:28:00,,Partner,Transfer
+7 years,A592428,Dog,Brittany,White/Brown,2006-01-23T00:00:00,2013-11-22T18:51:00,2013-11-22T18:51:00,Buddy,,Return to Owner
+5 years,A666001,Dog,Australian Shepherd Mix,Black/Tan,2008-10-25T00:00:00,2013-10-31T18:02:00,2013-10-31T18:02:00,Hershey,,Adoption
+10 months,A679736,Cat,Domestic Shorthair Mix,Brown Tabby,2013-07-25T00:00:00,2014-05-26T18:12:00,2014-05-26T18:12:00,,SCRP,Transfer
+10 months,A671106,Cat,Domestic Longhair Mix,Black,2013-03-18T00:00:00,2014-01-19T17:35:00,2014-01-19T17:35:00,,SCRP,Transfer
+5 months,A688062,Dog,Labrador Retriever Mix,Brown/White,2014-04-14T00:00:00,2014-09-27T15:09:00,2014-09-27T15:09:00,,,Adoption
+11 months,A678573,Cat,Domestic Shorthair Mix,Orange Tabby/White,2013-06-10T00:00:00,2014-06-08T16:53:00,2014-06-08T16:53:00,*Orville,,Adoption
+3 years,A687004,Dog,Pit Bull Mix,Tan/White,2011-08-30T00:00:00,2014-09-20T11:19:00,2014-09-20T11:19:00,*Jenni,,Adoption
+1 year,A669193,Dog,Pit Bull Mix,Brown/White,2012-12-16T00:00:00,2013-12-23T17:22:00,2013-12-23T17:22:00,Daisy,,Return to Owner
+5 months,A661614,Dog,Chihuahua Shorthair Mix,White,2013-07-07T00:00:00,2013-12-27T14:28:00,2013-12-27T14:28:00,Biscuit,Foster,Adoption
+2 months,A668531,Dog,Australian Cattle Dog Mix,Black/White,2013-10-04T00:00:00,2013-12-06T16:34:00,2013-12-06T16:34:00,*Hope,Partner,Transfer
+7 months,A684739,Dog,Australian Shepherd Mix,White/Brown,2014-03-27T00:00:00,2014-11-15T17:02:00,2014-11-15T17:02:00,Trisha,,Return to Owner
+1 year,A626164,Cat,Domestic Shorthair Mix,Black,2012-04-16T00:00:00,2014-01-30T16:11:00,2014-01-30T16:11:00,Salem,,Adoption
+2 months,A663020,Dog,Chihuahua Shorthair Mix,Black,2013-07-30T00:00:00,2013-10-19T17:04:00,2013-10-19T17:04:00,*June,Foster,Adoption
+1 year,A669753,Cat,Domestic Shorthair Mix,Brown Tabby,2012-12-26T00:00:00,2014-01-03T17:19:00,2014-01-03T17:19:00,*Ursula,Partner,Transfer
+2 months,A687770,Cat,Domestic Shorthair Mix,Torbie,2014-09-09T00:00:00,2014-11-28T14:55:00,2014-11-28T14:55:00,*Lily,,Adoption
+4 years,A580685,Dog,Pit Bull Mix,Brown Brindle/White,2009-11-06T00:00:00,2014-03-25T11:33:00,2014-03-25T11:33:00,Bella,Aggressive,Euthanasia
+2 months,A685766,Dog,Pointer/Labrador Retriever,Brown/White,2014-06-12T00:00:00,2014-08-15T17:01:00,2014-08-15T17:01:00,Bosales,,Return to Owner
+2 months,A666264,Dog,Australian Cattle Dog Mix,Red Tick/Brown Merle,2013-08-29T00:00:00,2013-11-01T19:07:00,2013-11-01T19:07:00,Ash,,Adoption
+4 years,A683813,Dog,Chihuahua Shorthair Mix,Black/Tan,2010-07-16T00:00:00,2014-07-26T17:32:00,2014-07-26T17:32:00,Lilly,,Adoption
+3 years,A688206,Cat,Domestic Longhair Mix,Orange Tabby,2011-09-16T00:00:00,2014-09-17T14:06:00,2014-09-17T14:06:00,Garfield,Partner,Transfer
+6 months,A667941,Dog,Labrador Retriever Mix,Black,2013-05-25T00:00:00,2013-11-25T18:38:00,2013-11-25T18:38:00,,Partner,Transfer
+8 years,A667359,Cat,Domestic Shorthair Mix,White/Orange Tabby,2005-11-16T00:00:00,2013-11-18T17:31:00,2013-11-18T17:31:00,Garfield,,Return to Owner
+4 years,A689369,Dog,Pit Bull Mix,Red/White,2010-10-02T00:00:00,2014-11-29T17:59:00,2014-11-29T17:59:00,*Elmer,Partner,Transfer
+7 months,A688884,Dog,Bull Terrier Mix,White/Black,2014-02-25T00:00:00,2014-09-29T17:49:00,2014-09-29T17:49:00,Spud,,Adoption
+1 year,A677215,Dog,Labrador Retriever Mix,Chocolate/White,2013-04-21T00:00:00,2014-05-14T18:54:00,2014-05-14T18:54:00,*Hershey,,Adoption
+3 years,A625324,Dog,Pit Bull Mix,Tan/White,2010-04-23T00:00:00,2014-02-10T12:24:00,2014-02-10T12:24:00,Noname,,Return to Owner
+4 months,A675626,Dog,Whippet Mix,Black,2013-11-30T00:00:00,2014-04-05T13:21:00,2014-04-05T13:21:00,,Partner,Transfer
+6 months,A686388,Cat,Domestic Shorthair Mix,Blue,2014-03-01T00:00:00,2014-09-01T14:11:00,2014-09-01T14:11:00,Mina,,Adoption
+3 years,A675315,Dog,Dachshund Wirehair Mix,Tricolor,2011-03-26T00:00:00,2014-04-02T15:48:00,2014-04-02T15:48:00,*Greta,,Adoption
+1 month,A684824,Cat,Domestic Shorthair Mix,Black/White,2014-06-29T00:00:00,2014-08-06T14:23:00,2014-08-06T14:23:00,*Michonne,Partner,Transfer
+2 years,A672456,Dog,German Shorthair Pointer Mix,Black/Blue Merle,2011-08-10T00:00:00,2014-02-21T18:47:00,2014-02-21T18:47:00,Dexter,Partner,Transfer
+5 months,A686978,Cat,Siamese Mix,Seal Point,2014-03-29T00:00:00,2014-08-30T09:00:00,2014-08-30T09:00:00,,SCRP,Transfer
+2 years,A672082,Dog,Pit Bull Mix,Blue/White,2012-02-03T00:00:00,2014-02-03T17:19:00,2014-02-03T17:19:00,Lola,,Return to Owner
+2 months,A680663,Cat,Domestic Shorthair Mix,Torbie,2014-04-05T00:00:00,2014-06-30T18:17:00,2014-06-30T18:17:00,*Juliet,,Adoption
+9 years,A677147,Dog,Beagle Mix,White/Tan,2005-04-20T00:00:00,2014-04-20T16:21:00,2014-04-20T16:21:00,Joy,,Return to Owner
+2 weeks,A681042,Cat,Domestic Shorthair Mix,Blue/White,2014-05-27T00:00:00,2014-06-11T17:11:00,2014-06-11T17:11:00,,Partner,Transfer
+2 months,A680414,Cat,Domestic Shorthair Mix,Blue Tabby/White,2014-04-17T00:00:00,2014-07-08T11:16:00,2014-07-08T11:16:00,*Twix,Foster,Adoption
+2 years,A677404,Dog,Pembroke Welsh Corgi/Australian Cattle Dog,Tan/White,2011-10-24T00:00:00,2014-05-05T15:16:00,2014-05-05T15:16:00,*Annie,Partner,Transfer
+1 year,A673022,Other,Bat,Brown/Black,2013-02-19T00:00:00,2014-02-19T11:48:00,2014-02-19T11:48:00,,Rabies Risk,Euthanasia
+1 month,A683224,Cat,Domestic Shorthair Mix,Blue,2014-05-24T00:00:00,2014-07-08T17:01:00,2014-07-08T17:01:00,,Suffering,Euthanasia
+4 months,A671082,Dog,Chihuahua Shorthair/Dachshund,White/Black,2013-09-07T00:00:00,2014-01-22T17:41:00,2014-01-22T17:41:00,Mcnugget,,Adoption
+2 weeks,A677631,Cat,Domestic Shorthair Mix,Black/White,2014-04-12T00:00:00,2014-04-27T12:07:00,2014-04-27T12:07:00,,Partner,Transfer
+2 months,A677077,Cat,Domestic Medium Hair Mix,Orange Tabby,2014-02-19T00:00:00,2014-04-26T15:43:00,2014-04-26T15:43:00,Novio,,Adoption
+2 months,A682239,Cat,Domestic Shorthair Mix,Tortie,2014-05-25T00:00:00,2014-08-03T16:10:00,2014-08-03T16:10:00,*Rust,Foster,Adoption
+2 years,A687677,Dog,Australian Cattle Dog Mix,Red Merle/White,2012-03-08T00:00:00,2014-09-12T17:29:00,2014-09-12T17:29:00,,,Adoption
+6 months,A693905,Cat,Domestic Shorthair Mix,Calico,2014-06-16T00:00:00,2014-12-17T09:00:00,2014-12-17T09:00:00,,SCRP,Transfer
+3 years,A666882,Dog,Great Pyrenees Mix,White,2010-11-08T00:00:00,2013-12-01T18:09:00,2013-12-01T18:09:00,Zeus,,Adoption
+6 years,A672684,Dog,Pit Bull Mix,Brown/White,2008-02-14T00:00:00,2014-06-01T11:11:00,2014-06-01T11:11:00,*Quest,Partner,Transfer
+7 years,A679110,Dog,Lhasa Apso Mix,Brown/White,2007-05-16T00:00:00,2014-05-19T12:49:00,2014-05-19T12:49:00,,Partner,Transfer
+3 years,A679444,Other,Raccoon Mix,Black/Gray,2011-05-21T00:00:00,2014-05-21T12:25:00,2014-05-21T12:25:00,,Rabies Risk,Euthanasia
+3 years,A686527,Dog,Tibetan Spaniel Mix,White/Buff,2011-08-23T00:00:00,2014-08-23T17:04:00,2014-08-23T17:04:00,Cyrano,,Return to Owner
+2 months,A680819,Cat,Domestic Medium Hair Mix,Cream Tabby,2014-03-24T00:00:00,2014-06-15T15:48:00,2014-06-15T15:48:00,,,Adoption
+1 month,A682822,Dog,Chihuahua Shorthair Mix,Brown,2014-05-29T00:00:00,2014-07-27T11:45:00,2014-07-27T11:45:00,Maxine,Foster,Adoption
+9 years,A568980,Dog,Blue Lacy Mix,Tan,2004-03-19T00:00:00,2013-10-17T13:32:00,2013-10-17T13:32:00,Polly,,Return to Owner
+2 months,A681211,Dog,Labrador Retriever Mix,Black/Tan,2014-04-13T00:00:00,2014-06-19T17:11:00,2014-06-19T17:11:00,,Partner,Transfer
+5 years,A665165,Dog,Miniature Poodle Mix,Apricot,2008-10-14T00:00:00,2013-10-16T17:08:00,2013-10-16T17:08:00,Charlie,,Adoption
+1 year,A672566,Dog,Pointer Mix,White/Black,2012-08-12T00:00:00,2014-02-13T19:03:00,2014-02-13T19:03:00,Cookies,,Return to Owner
+8 months,A663004,Dog,Bulldog/Australian Cattle Dog,Black/White,2013-01-14T00:00:00,2013-10-02T18:58:00,2013-10-02T18:58:00,*Allie,,Adoption
+13 years,A675711,Dog,Yorkshire Terrier Mix,Tan/Silver,2001-04-01T00:00:00,2014-04-01T11:14:00,2014-04-01T11:14:00,Jazzmen,,Return to Owner
+5 years,A563563,Dog,Bullmastiff Mix,Brown Brindle/White,2007-12-26T00:00:00,2013-10-26T17:41:00,2013-10-26T17:41:00,Copper,,Return to Owner
+4 weeks,A673750,Other,Bat,Brown/Black,2014-02-01T00:00:00,2014-03-01T17:25:00,2014-03-01T17:25:00,,Rabies Risk,Euthanasia
+1 month,A667421,Dog,German Shepherd Mix,Black/Tan,2013-10-01T00:00:00,2013-11-19T18:58:00,2013-11-19T18:58:00,,Partner,Transfer
+3 years,A690726,Dog,Staffordshire Mix,Chocolate/White,2011-10-24T00:00:00,2014-11-08T07:31:00,2014-11-08T07:31:00,,,Adoption
+1 year,A680076,Dog,Manchester Terrier/Beagle,Black/Brown,2013-05-29T00:00:00,2014-07-06T16:51:00,2014-07-06T16:51:00,Dalton,,Adoption
+1 year,A682584,Dog,Chihuahua Shorthair Mix,Tan/White,2013-06-30T00:00:00,2014-07-13T16:48:00,2014-07-13T16:48:00,,,Adoption
+11 years,A537300,Dog,Rottweiler,Black/Brown,2003-03-22T00:00:00,2014-04-23T17:13:00,2014-04-23T17:13:00,Niko,,Return to Owner
+11 months,A670245,Dog,Doberman Pinsch Mix,Brown/Tan,2013-02-04T00:00:00,2014-01-11T13:25:00,2014-01-11T13:25:00,*Fiona,,Adoption
+2 months,A680264,Dog,German Shepherd,Black/Tan,2014-03-16T00:00:00,2014-05-31T16:31:00,2014-05-31T16:31:00,,Partner,Transfer
+2 months,A665817,Dog,Chihuahua Shorthair Mix,White/Chocolate,2013-08-08T00:00:00,2013-10-27T16:30:00,2013-10-27T16:30:00,,Partner,Transfer
+2 years,A692219,Cat,Domestic Shorthair Mix,Calico,2012-11-16T00:00:00,2014-11-25T18:37:00,2014-11-25T18:37:00,Jelly Bean,SCRP,Transfer
+1 year,A677021,Other,Raccoon,Black/Gray,2013-04-18T00:00:00,2014-04-18T12:53:00,2014-04-18T12:53:00,,Suffering,Euthanasia
+2 years,A682550,Dog,Labrador Retriever Mix,Chocolate,2012-06-29T00:00:00,2014-08-30T11:42:00,2014-08-30T11:42:00,Booboo,,Return to Owner
+2 years,A669134,Other,Raccoon Mix,Black/Gray,2011-12-15T00:00:00,2013-12-15T18:01:00,2013-12-15T18:01:00,,Rabies Risk,Euthanasia
+4 months,A688479,Cat,Domestic Shorthair Mix,Tortie,2014-05-19T00:00:00,2014-09-20T11:52:00,2014-09-20T11:52:00,Cathy,,Return to Owner
+2 years,A685801,Dog,Boxer Mix,Brown Brindle,2012-04-26T00:00:00,2014-11-03T10:35:00,2014-11-03T10:35:00,Frenchie,,Return to Owner
+3 years,A692409,Dog,Miniature Poodle Mix,White,2011-01-19T00:00:00,2014-11-20T11:06:00,2014-11-20T11:06:00,Paloma,,Return to Owner
+2 months,A664618,Dog,Chihuahua Shorthair Mix,Black/Tan,2013-07-16T00:00:00,2013-10-10T17:31:00,2013-10-10T17:31:00,Sierra,,Adoption
+5 months,A673538,Dog,Australian Kelpie,Brown/White,2013-09-25T00:00:00,2014-03-03T15:52:00,2014-03-03T15:52:00,,Partner,Transfer
+1 month,A688741,Cat,Domestic Shorthair Mix,Torbie,2014-08-24T00:00:00,2014-10-05T15:10:00,2014-10-05T15:10:00,*Kanga,Partner,Transfer
+3 months,A664514,Cat,Manx Mix,Brown Tabby/White,2013-06-19T00:00:00,2013-10-13T18:51:00,2013-10-13T18:51:00,Zane,,Adoption
+6 months,A687263,Dog,Miniature Schnauzer/Miniature Poodle,Black,2014-03-02T00:00:00,2014-09-03T13:51:00,2014-09-03T13:51:00,Puma,Partner,Transfer
+1 year,A671065,Cat,Domestic Shorthair Mix,Orange Tabby,2012-07-17T00:00:00,2014-01-21T13:14:00,2014-01-21T13:14:00,Ron Weasley,Partner,Transfer
+5 months,A673579,Dog,Labrador Retriever/Pit Bull,Yellow,2013-09-27T00:00:00,2014-03-14T18:37:00,2014-03-14T18:37:00,*Charisma,,Adoption
+1 month,A678248,Cat,Domestic Medium Hair Mix,Brown Tabby,2014-04-06T00:00:00,2014-05-21T17:37:00,2014-05-21T17:37:00,,Partner,Transfer
+1 year,A678109,Dog,Labrador Retriever/Border Collie,Black/White,2013-05-04T00:00:00,2014-05-09T13:11:00,2014-05-09T13:11:00,,Partner,Transfer
+16 years,A670616,Cat,Siamese Mix,Lynx Point,1998-01-11T00:00:00,2014-02-12T18:34:00,2014-02-12T18:34:00,Laurel,,Adoption
+1 year,A669510,Dog,Rottweiler/Labrador Retriever,Black/Tan,2012-12-21T00:00:00,2014-01-01T18:45:00,2014-01-01T18:45:00,Kimchi,,Adoption
+1 year,A676786,Dog,Chihuahua Shorthair Mix,White/Brown,2013-04-15T00:00:00,2014-04-20T18:34:00,2014-04-20T18:34:00,Tuzi,,Adoption
+1 year,A671647,Dog,Border Terrier Mix,Gold,2013-01-28T00:00:00,2014-02-04T12:50:00,2014-02-04T12:50:00,,,Adoption
+13 years,A352555,Dog,Labrador Retriever Mix,Tan,2001-06-30T00:00:00,2014-08-10T18:57:00,2014-08-10T18:57:00,Harley,,Return to Owner
+8 years,A669124,Dog,Miniature Poodle Mix,Brown,2005-12-15T00:00:00,2013-12-20T11:34:00,2013-12-20T11:34:00,,Partner,Transfer
+2 years,A688164,Dog,Collie Smooth/Labrador Retriever,Brown/White,2012-09-15T00:00:00,2014-09-15T17:01:00,2014-09-15T17:01:00,Krypto,,Return to Owner
+10 months,A669279,Dog,Anatol Shepherd Mix,Tricolor,2013-02-17T00:00:00,2013-12-24T15:33:00,2013-12-24T15:33:00,Sagan,,Adoption
+10 months,A678311,Dog,Labrador Retriever,Black,2013-09-07T00:00:00,2014-07-27T12:26:00,2014-07-27T12:26:00,*Bastian,,Adoption
+2 months,A683161,Cat,Domestic Longhair Mix,Blue/White,2014-04-15T00:00:00,2014-07-11T18:54:00,2014-07-11T18:54:00,,,Adoption
+5 years,A665982,Dog,Chihuahua Shorthair/Cardigan Welsh Corgi,White/Tan,2008-10-25T00:00:00,2013-10-26T14:43:00,2013-10-26T14:43:00,Minnie,,Return to Owner
+4 years,A685532,Dog,Beagle Mix,Tricolor,2010-08-09T00:00:00,2014-08-09T12:27:00,2014-08-09T12:27:00,Katie,,Return to Owner
+2 months,A669828,Dog,Leonberger Mix,Tan/White,2013-10-21T00:00:00,2013-12-28T15:18:00,2013-12-28T15:18:00,,Partner,Transfer
+4 years,A575091,Cat,Siamese Mix,Lynx Point,2010-04-17T00:00:00,2014-12-15T17:04:00,2014-12-15T17:04:00,Luna,,Return to Owner
+2 months,A680973,Dog,Australian Shepherd/Border Collie,Sable/White,2014-04-10T00:00:00,2014-06-15T18:47:00,2014-06-15T18:47:00,,,Adoption
+1 year,A683570,Dog,Boxer Mix,White,2013-07-12T00:00:00,2014-07-16T17:37:00,2014-07-16T17:37:00,Layla,,Adoption
+2 months,A688074,Cat,Domestic Medium Hair Mix,Calico,2014-06-30T00:00:00,2014-09-17T18:26:00,2014-09-17T18:26:00,Marley,,Adoption
+2 years,A688983,Dog,Miniature Schnauzer/Miniature Poodle,White,2012-09-27T00:00:00,2014-10-01T18:43:00,2014-10-01T18:43:00,Captain,,Adoption
+1 year,A681310,Dog,Finnish Spitz Mix,Brown/Tan,2013-06-14T00:00:00,2014-08-06T17:43:00,2014-08-06T17:43:00,Nestle,,Return to Owner
+3 months,A664952,Cat,Domestic Shorthair Mix,Black,2013-09-11T00:00:00,2013-12-15T19:10:00,2013-12-15T19:10:00,*Alice,Foster,Adoption
+1 year,A685756,Dog,German Shepherd Mix,Black/White,2013-08-12T00:00:00,2014-08-12T19:12:00,2014-08-12T19:12:00,Vivian,,Return to Owner
+3 years,A689995,Dog,Pit Bull Mix,Black/White,2011-10-12T00:00:00,2014-11-27T11:52:00,2014-11-27T11:52:00,*Petunia,Foster,Adoption
+2 years,A666700,Dog,Chihuahua Shorthair Mix,Black/Tricolor,2011-11-06T00:00:00,2013-11-11T17:57:00,2013-11-11T17:57:00,Pie De Choco,,Adoption
+3 years,A688011,Cat,Domestic Shorthair Mix,Blue Tabby,2011-09-13T00:00:00,2014-11-05T15:47:00,2014-11-05T15:47:00,Cuddles,,Return to Owner
+6 years,A644391,Cat,Domestic Shorthair Mix,Cream Tabby,2007-12-26T00:00:00,2014-11-12T12:58:00,2014-11-12T12:58:00,*Pooh Bear,,Adoption
+3 years,A666578,Dog,Anatol Shepherd/Labrador Retriever,Brown,2010-11-04T00:00:00,2013-11-04T14:32:00,2013-11-04T14:32:00,Wednesday,Partner,Transfer
+5 months,A691847,Dog,Pointer Mix,Black/White,2014-05-26T00:00:00,2014-11-22T18:49:00,2014-11-22T18:49:00,Hero,,Adoption
+3 months,A688552,Cat,Domestic Longhair Mix,Brown Tabby,2014-08-20T00:00:00,2014-12-18T14:29:00,2014-12-18T14:29:00,Tucker,Foster,Adoption
+3 weeks,A691086,Cat,Domestic Shorthair Mix,Cream Tabby,2014-10-07T00:00:00,2014-10-30T10:37:00,2014-10-30T10:37:00,,Partner,Transfer
+1 month,A678917,Cat,Domestic Shorthair Mix,Torbie,2014-04-14T00:00:00,2014-05-20T09:52:00,2014-05-20T09:52:00,*Louisa,,Died
+5 years,A672410,Dog,Beagle Mix,Tricolor,2009-02-09T00:00:00,2014-02-11T18:16:00,2014-02-11T18:16:00,Myles,,Return to Owner
+5 years,A585940,Dog,Pit Bull,Black/White,2008-10-01T00:00:00,2013-11-21T15:29:00,2013-11-21T15:29:00,Brolli,Aggressive,Euthanasia
+1 month,A692964,Dog,Australian Cattle Dog Mix,White/Black,2014-10-10T00:00:00,2014-12-05T18:29:00,2014-12-05T18:29:00,,Foster,Adoption
+1 year,A679999,Cat,Domestic Medium Hair Mix,Orange Tabby/White,2013-05-28T00:00:00,2014-05-29T19:13:00,2014-05-29T19:13:00,,SCRP,Transfer
+2 weeks,A677713,Cat,Domestic Shorthair Mix,Brown Tabby,2014-04-09T00:00:00,2014-04-28T14:49:00,2014-04-28T14:49:00,,Partner,Transfer
+3 years,A672466,Dog,English Bulldog Mix,Brown/White,2011-02-10T00:00:00,2014-02-11T19:05:00,2014-02-11T19:05:00,Tella,,Return to Owner
+1 month,A664638,Cat,Domestic Longhair Mix,Black Smoke,2013-08-15T00:00:00,2013-10-09T18:48:00,2013-10-09T18:48:00,*Minerva,Partner,Transfer
+2 years,A678011,Dog,Pit Bull Mix,Gray/White,2012-05-02T00:00:00,2014-05-09T16:33:00,2014-05-09T16:33:00,Rhino,,Return to Owner
+8 months,A688558,Cat,Domestic Shorthair Mix,Orange Tabby,2014-01-20T00:00:00,2014-10-01T15:51:00,2014-10-01T15:51:00,Tiney,Partner,Transfer
+4 years,A664943,Dog,Labrador Retriever Mix,Black,2009-12-31T00:00:00,2014-01-01T19:13:00,2014-01-01T19:13:00,*Leo,,Adoption
+2 years,A666522,Dog,Pit Bull Mix,Blue,2011-11-02T00:00:00,2013-12-30T13:52:00,2013-12-30T13:52:00,*Sonia,Behavior,Euthanasia
+5 years,A670297,Dog,Labrador Retriever,Yellow,2009-01-05T00:00:00,2014-01-06T11:15:00,2014-01-06T11:15:00,Luke,,Return to Owner
+7 years,A571229,Dog,Pit Bull Mix,Brown Brindle,2006-04-18T00:00:00,2014-03-27T08:11:00,2014-03-27T08:11:00,Chokolate,Partner,Transfer
+4 weeks,A672636,Other,Raccoon,Brown/Black,2014-01-13T00:00:00,2014-02-13T19:31:00,2014-02-13T19:31:00,,,Euthanasia
+15 years,A678563,Dog,Pit Bull Mix,Brown Brindle,1999-05-10T00:00:00,2014-05-10T13:57:00,2014-05-10T13:57:00,Bentley,,Return to Owner
+3 years,A689913,Other,Rabbit Sh Mix,Tricolor,2011-10-11T00:00:00,2014-10-12T11:58:00,2014-10-12T11:58:00,,Partner,Transfer
+1 year,A673585,Dog,Labrador Retriever Mix,Red,2013-03-26T00:00:00,2014-04-20T17:11:00,2014-04-20T17:11:00,Bella,,Adoption
+1 year,A673464,Dog,Beagle/Chinese Sharpei,Tricolor,2012-11-24T00:00:00,2014-02-28T14:39:00,2014-02-28T14:39:00,Wilma,,Adoption
+10 years,A328422,Dog,Parson Russell Terrier Mix,White/Black,2003-04-13T00:00:00,2014-03-17T11:55:00,2014-03-17T11:55:00,Cru,,Return to Owner
+9 months,A689477,Cat,Domestic Shorthair Mix,Tortie,2014-01-04T00:00:00,2014-10-10T15:07:00,2014-10-10T15:07:00,Buffy,Partner,Transfer
+10 months,A667144,Cat,Domestic Shorthair Mix,Calico,2013-01-13T00:00:00,2013-11-29T17:50:00,2013-11-29T17:50:00,Delores,,Adoption
+4 months,A685958,Dog,Beagle Mix,White/Tan,2014-03-31T00:00:00,2014-08-19T17:05:00,2014-08-19T17:05:00,Cody,,Adoption
+1 year,A679553,Other,Bat,Brown,2013-05-22T00:00:00,2014-05-22T16:40:00,2014-05-22T16:40:00,,Rabies Risk,Euthanasia
+3 years,A613954,Dog,Miniature Pinscher,Black/Tan,2010-05-26T00:00:00,2013-12-07T12:04:00,2013-12-07T12:04:00,Snicker,,Adoption
+2 months,A688119,Dog,Chihuahua Shorthair/Dachshund,Brown/Black,2014-08-07T00:00:00,2014-10-19T13:41:00,2014-10-19T13:41:00,*Rosie,Foster,Adoption
+3 months,A680219,Dog,Pit Bull Mix,Blue/White,2014-03-16T00:00:00,2014-06-18T12:09:00,2014-06-18T12:09:00,Scarlett,Foster,Adoption
+2 years,A692480,Other,Bat Mix,Brown,2012-11-21T00:00:00,2014-11-21T13:10:00,2014-11-21T13:10:00,,Rabies Risk,Euthanasia
+1 year,A668847,Dog,Pit Bull/Boxer,Brown/White,2012-06-10T00:00:00,2014-01-27T15:33:00,2014-01-27T15:33:00,*Tiger,,Adoption
+1 year,A684635,Dog,Chihuahua Shorthair Mix,Tan,2013-07-26T00:00:00,2014-08-06T18:43:00,2014-08-06T18:43:00,Bandito,,Adoption
+3 months,A689130,Cat,Domestic Shorthair Mix,Brown Tabby,2014-06-15T00:00:00,2014-09-29T19:28:00,2014-09-29T19:28:00,,Partner,Transfer
+2 years,A687416,Dog,Staffordshire Mix,Chocolate/White,2012-09-04T00:00:00,2014-09-14T15:09:00,2014-09-14T15:09:00,*Liam,,Adoption
+1 year,A641881,Dog,Labrador Retriever Mix,Yellow,2012-06-17T00:00:00,2014-02-11T13:23:00,2014-02-11T13:23:00,Sonny Boy,,Return to Owner
+8 years,A674331,Dog,Labrador Retriever Mix,Yellow,2006-03-11T00:00:00,2014-05-03T08:41:00,2014-05-03T08:41:00,*Nicholas,,Adoption
+2 months,A687156,Cat,Domestic Medium Hair Mix,Brown Tabby,2014-06-16T00:00:00,2014-09-06T19:07:00,2014-09-06T19:07:00,,,Adoption
+3 months,A691709,Cat,Domestic Shorthair Mix,Brown Tabby,2014-08-08T00:00:00,2014-11-25T18:40:00,2014-11-25T18:40:00,,SCRP,Transfer
+2 months,A669542,Dog,Cocker Spaniel Mix,Brown,2013-10-07T00:00:00,2013-12-23T19:11:00,2013-12-23T19:11:00,,,Adoption
+4 months,A665661,Cat,Domestic Shorthair Mix,White/Black,2013-08-22T00:00:00,2013-12-26T09:31:00,2013-12-26T09:31:00,Julia,Foster,Adoption
+3 months,A690538,Dog,Maltese Mix,White/Tan,2014-07-22T00:00:00,2014-10-30T11:19:00,2014-10-30T11:19:00,*Chelsea,,Adoption
+1 month,A679781,Cat,Domestic Shorthair Mix,Blue Tabby,2014-04-28T00:00:00,2014-06-20T15:04:00,2014-06-20T15:04:00,Scout,,Adoption
+9 years,A666253,Dog,Labrador Retriever Mix,Black/Gray,2004-10-29T00:00:00,2013-11-10T10:44:00,2013-11-10T10:44:00,*Sybil,Suffering,Euthanasia
+12 years,A663644,Dog,Manchester Terrier,Black/Tan,2001-09-27T00:00:00,2013-10-02T15:08:00,2013-10-02T15:08:00,Cookie,,Return to Owner
+4 months,A667187,Cat,Domestic Medium Hair Mix,Calico,2013-07-14T00:00:00,2013-11-15T14:39:00,2013-11-15T14:39:00,,SCRP,Transfer
+2 years,A669003,Dog,Shih Tzu,Black/White,2011-12-12T00:00:00,2013-12-13T11:54:00,2013-12-13T11:54:00,,Partner,Transfer
+2 months,A666265,Dog,Australian Cattle Dog Mix,Red Merle,2013-08-29T00:00:00,2013-11-04T15:49:00,2013-11-04T15:49:00,*Murphy,Partner,Transfer
+3 days,A681701,Cat,Domestic Shorthair Mix,Brown Tabby/White,2014-06-16T00:00:00,2014-06-19T14:39:00,2014-06-19T14:39:00,,Suffering,Euthanasia
+5 years,A673085,Dog,Maltese Mix,White,2009-02-19T00:00:00,2014-03-23T14:07:00,2014-03-23T14:07:00,*Gabriel,,Adoption
+1 year,A690228,Other,Bat Mix,Brown,2013-10-16T00:00:00,2014-10-17T08:24:00,2014-10-17T08:24:00,,Rabies Risk,Euthanasia
+8 months,A663825,Dog,Labrador Retriever Mix,Brown,2013-01-24T00:00:00,2013-10-02T15:25:00,2013-10-02T15:25:00,,Partner,Transfer
+2 months,A690407,Dog,Pit Bull Mix,Brown Brindle/White,2014-08-05T00:00:00,2014-10-22T18:00:00,2014-10-22T18:00:00,Jaws,,Return to Owner
+3 months,A671089,Dog,Chihuahua Shorthair Mix,Brown/White,2014-01-17T00:00:00,2014-04-29T08:51:00,2014-04-29T08:51:00,*Rex,Foster,Adoption
+1 year,A663893,Dog,German Shepherd Mix,Tan/Black,2012-09-25T00:00:00,2013-10-08T18:22:00,2013-10-08T18:22:00,Khaleesi,,Adoption
+4 months,A689722,Dog,Chihuahua Shorthair/Dachshund,Black/Brown,2014-07-08T00:00:00,2014-11-07T17:22:00,2014-11-07T17:22:00,*Tulip,Foster,Adoption
+7 months,A687078,Dog,Pit Bull Mix,Black/White,2013-12-31T00:00:00,2014-08-31T11:22:00,2014-08-31T11:22:00,Remington,,Return to Owner
+2 months,A675235,Dog,Plott Hound/Labrador Retriever,Brown Brindle,2014-01-12T00:00:00,2014-03-30T18:30:00,2014-03-30T18:30:00,Princess,,Adoption
+1 year,A672217,Dog,Chihuahua Shorthair Mix,Red,2012-08-05T00:00:00,2014-02-10T17:16:00,2014-02-10T17:16:00,,Partner,Transfer
+1 year,A681349,Dog,Border Collie,Black/White,2013-06-15T00:00:00,2014-07-16T19:00:00,2014-07-16T19:00:00,Beau,Foster,Adoption
+2 years,A684620,Dog,Dachshund/Jack Russell Terrier,Red/White,2012-07-26T00:00:00,2014-07-30T17:00:00,2014-07-30T17:00:00,,,Adoption
+4 months,A685901,Cat,Ragdoll Mix,Tortie Point,2014-04-14T00:00:00,2014-08-16T09:00:00,2014-08-16T09:00:00,,SCRP,Transfer
+1 month,A688808,Cat,Domestic Shorthair Mix,Blue,2014-08-17T00:00:00,2014-09-29T17:51:00,2014-09-29T17:51:00,,Partner,Transfer
+9 years,A628369,Dog,Lhasa Apso/Miniature Poodle,Cream,2004-05-27T00:00:00,2014-02-21T13:04:00,2014-02-21T13:04:00,Lucky,,Return to Owner
+9 months,A665648,Other,Fox Mix,White/Gray,2013-01-21T00:00:00,2013-10-27T15:06:00,2013-10-27T15:06:00,,Partner,Transfer
+3 weeks,A677564,Cat,Domestic Shorthair Mix,Black,2014-04-04T00:00:00,2014-04-26T13:41:00,2014-04-26T13:41:00,,Rabies Risk,Euthanasia
+7 years,A667079,Dog,Chihuahua Shorthair Mix,Chocolate/White,2006-11-12T00:00:00,2013-11-21T13:48:00,2013-11-21T13:48:00,*Simon,Partner,Transfer
+2 years,A680793,Dog,Chihuahua Shorthair Mix,Brown,2012-06-08T00:00:00,2014-06-17T16:33:00,2014-06-17T16:33:00,Cocco,,Adoption
+6 months,A686753,Cat,Domestic Shorthair Mix,Tortie,2014-02-11T00:00:00,2014-09-01T14:24:00,2014-09-01T14:24:00,*Truffle,,Adoption
+1 month,A681157,Cat,Domestic Shorthair Mix,Black,2014-04-28T00:00:00,2014-06-13T15:53:00,2014-06-13T15:53:00,,Medical,Euthanasia
+3 weeks,A688748,Cat,Domestic Shorthair Mix,Brown Tabby,2014-09-01T00:00:00,2014-09-23T13:23:00,2014-09-23T13:23:00,,Partner,Transfer
+1 year,A660220,Dog,Yorkshire Terrier/Miniature Poodle,Gray,2012-02-05T00:00:00,2013-12-19T16:38:00,2013-12-19T16:38:00,Jade,Foster,Adoption
+1 year,A671184,Cat,Domestic Medium Hair Mix,Black,2012-07-20T00:00:00,2014-01-21T15:12:00,2014-01-21T15:12:00,,SCRP,Transfer
+3 months,A692887,Cat,Domestic Shorthair Mix,Blue Tabby,2014-08-27T00:00:00,2014-12-02T18:15:00,2014-12-02T18:15:00,Moby Dixson,,Adoption
+3 months,A691711,Cat,Domestic Shorthair Mix,Brown Tabby/White,2014-08-08T00:00:00,2014-11-09T09:00:00,2014-11-09T09:00:00,,SCRP,Transfer
+2 months,A680005,Dog,Australian Kelpie Mix,Tan/Black,2014-03-29T00:00:00,2014-06-01T18:16:00,2014-06-01T18:16:00,,,Adoption
+5 years,A674642,Dog,Labrador Retriever Mix,Black/White,2009-03-23T00:00:00,2014-03-31T16:25:00,2014-03-31T16:25:00,*Kayla,,Adoption
+6 days,A679410,Cat,Domestic Shorthair Mix,Black/White,2014-05-14T00:00:00,2014-05-20T17:18:00,2014-05-20T17:18:00,,Partner,Transfer
+5 months,A664596,Dog,Great Pyrenees Mix,White,2013-05-06T00:00:00,2013-10-09T17:38:00,2013-10-09T17:38:00,Ellie,,Adoption
+4 months,A673615,Dog,American Eskimo Mix,Cream,2013-10-27T00:00:00,2014-03-03T18:20:00,2014-03-03T18:20:00,,,Adoption
+1 year,A687187,Dog,Labrador Retriever/Border Collie,Black/White,2013-09-02T00:00:00,2014-10-13T12:14:00,2014-10-13T12:14:00,*Hopper,,Adoption
+1 month,A682954,Dog,Jack Russell Terrier Mix,Sable,2014-05-05T00:00:00,2014-07-05T16:49:00,2014-07-05T16:49:00,,Partner,Transfer
+6 months,A683880,Dog,Belgian Tervuren Mix,Black/White,2014-01-16T00:00:00,2014-07-23T19:44:00,2014-07-23T19:44:00,Princess,Partner,Transfer
+1 year,A664283,Cat,Domestic Shorthair Mix,Black/White,2012-10-01T00:00:00,2013-10-13T17:24:00,2013-10-13T17:24:00,Juliet,,Adoption
+2 years,A679085,Cat,Siamese Mix,Lynx Point,2012-05-16T00:00:00,2014-05-31T15:47:00,2014-05-31T15:47:00,*Elsa,,Adoption
+8 years,A683852,Dog,Shih Tzu Mix,Black/White,2006-07-21T00:00:00,2014-07-25T16:18:00,2014-07-25T16:18:00,Samson,,Return to Owner
+8 months,A676036,Dog,German Shepherd/Labrador Retriever,Sable,2013-08-03T00:00:00,2014-04-25T16:20:00,2014-04-25T16:20:00,Takis,,Adoption
+8 months,A666313,Dog,Leonberger Mix,Brown/White,2013-03-02T00:00:00,2013-11-03T17:26:00,2013-11-03T17:26:00,,,Adoption
+5 months,A670479,Dog,Dachshund Mix,Black/Brown,2013-08-13T00:00:00,2014-01-14T12:54:00,2014-01-14T12:54:00,*Regina,,Adoption
+2 years,A693312,Dog,Chihuahua Shorthair Mix,Yellow,2012-12-05T00:00:00,2014-12-10T15:23:00,2014-12-10T15:23:00,,Partner,Transfer
+1 year,A673970,Cat,Domestic Shorthair Mix,Orange/White,2013-03-05T00:00:00,2014-03-07T15:44:00,2014-03-07T15:44:00,,Suffering,Euthanasia
+6 years,A676600,Cat,Domestic Medium Hair,Cream Tabby,2008-04-12T00:00:00,2014-04-17T18:14:00,2014-04-17T18:14:00,Sassy,,Return to Owner
+7 years,A691881,Dog,Chihuahua Shorthair Mix,Tan/White,2007-11-11T00:00:00,2014-11-12T16:57:00,2014-11-12T16:57:00,Poot,,Adoption
+2 years,A628628,Cat,Domestic Shorthair Mix,Calico,2012-03-30T00:00:00,2014-07-06T14:14:00,2014-07-06T14:14:00,Nala,,Adoption
+4 days,A684311,Dog,Chihuahua Shorthair Mix,Black,2014-07-18T00:00:00,2014-07-22T10:51:00,2014-07-22T10:51:00,,Partner,Transfer
+11 months,A679233,Dog,Miniature Poodle/Lhasa Apso,Black/White,2013-06-04T00:00:00,2014-05-22T17:37:00,2014-05-22T17:37:00,Chispita,,Return to Owner
+1 year,A676541,Cat,Domestic Shorthair Mix,Calico,2013-04-11T00:00:00,2014-05-10T12:44:00,2014-05-10T12:44:00,Tabs,,Adoption
+3 years,A680647,Dog,Miniature Schnauzer Mix,Black/White,2011-06-05T00:00:00,2014-06-09T17:13:00,2014-06-09T17:13:00,Mr. Magoo,,Adoption
+5 months,A676292,Dog,Miniature Pinscher/Chihuahua Shorthair,Black/Tan,2013-10-24T00:00:00,2014-04-08T15:29:00,2014-04-08T15:29:00,Blacky,Partner,Transfer
+2 years,A682876,Dog,Chihuahua Shorthair/Italian Greyhound,Brown/White,2012-07-04T00:00:00,2014-07-15T17:10:00,2014-07-15T17:10:00,*Versace,,Adoption
+4 years,A640416,Dog,Pit Bull Mix,White/Brown Brindle,2009-10-24T00:00:00,2014-09-06T18:57:00,2014-09-06T18:57:00,*Dawn,Partner,Transfer
+2 years,A684283,Dog,Border Collie Mix,Black/White,2012-07-21T00:00:00,2014-07-31T18:59:00,2014-07-31T18:59:00,Rocky,,Return to Owner
+2 years,A675129,Dog,Boxer Mix,White/Tricolor,2012-03-23T00:00:00,2014-03-27T17:09:00,2014-03-27T17:09:00,,Partner,Transfer
+1 year,A667578,Dog,Miniature Poodle Mix,White,2012-11-20T00:00:00,2013-11-23T17:33:00,2013-11-23T17:33:00,Chikis,,Return to Owner
+3 years,A666568,Dog,Pit Bull Mix,Black/White,2010-11-06T00:00:00,2013-11-07T16:52:00,2013-11-07T16:52:00,Willie,,Return to Owner
+1 month,A678653,Cat,Domestic Medium Hair Mix,Torbie,2014-03-27T00:00:00,2014-05-26T17:09:00,2014-05-26T17:09:00,Kaleysee,,Adoption
+4 years,A686756,Other,American Sable,Sable,2010-08-26T00:00:00,2014-08-31T12:01:00,2014-08-31T12:01:00,Mr Bunny,Partner,Transfer
+1 year,A667400,Dog,Chihuahua Shorthair Mix,White/Black,2012-11-17T00:00:00,2013-12-07T12:51:00,2013-12-07T12:51:00,Norbert,,Adoption
+3 years,A680183,Dog,Chihuahua Longhair Mix,Black/White,2011-06-01T00:00:00,2014-06-28T17:58:00,2014-06-28T17:58:00,Coyote,,Adoption
+1 year,A680670,Dog,Black/Tan Hound Mix,Black/Tan,2013-06-05T00:00:00,2014-06-08T12:53:00,2014-06-08T12:53:00,,,Adoption
+3 years,A678951,Cat,Domestic Shorthair Mix,Brown Tabby,2011-05-14T00:00:00,2014-05-26T12:55:00,2014-05-26T12:55:00,Tiger,,Adoption
+2 months,A668012,Cat,Domestic Shorthair Mix,Brown Tabby,2013-10-19T00:00:00,2013-12-23T15:27:00,2013-12-23T15:27:00,*Baxter,Foster,Adoption
+8 months,A686020,Dog,German Shepherd Mix,Black/Brown,2013-11-16T00:00:00,2014-08-16T12:01:00,2014-08-16T12:01:00,Sadie,,Return to Owner
+4 years,A590767,Dog,Chihuahua Shorthair,Tan/White,2009-06-24T00:00:00,2014-04-02T16:48:00,2014-04-02T16:48:00,Hercules,,Return to Owner
+3 weeks,A678837,Cat,Domestic Shorthair Mix,Torbie/White,2014-04-21T00:00:00,2014-05-13T13:22:00,2014-05-13T13:22:00,,Partner,Transfer
+2 years,A669284,Dog,Pit Bull Mix,Blue/White,2011-12-17T00:00:00,2013-12-19T13:37:00,2013-12-19T13:37:00,Dream,,Return to Owner
+5 years,A673609,Dog,Labrador Retriever Mix,Black/White,2009-02-27T00:00:00,2014-03-12T15:23:00,2014-03-12T15:23:00,*Andy,Partner,Transfer
+1 year,A690090,Cat,Domestic Shorthair Mix,Black/White,2013-10-14T00:00:00,2014-10-20T13:50:00,2014-10-20T13:50:00,,Partner,Transfer
+2 years,A684268,Dog,Great Dane/Mastiff,Black/White,2011-12-31T00:00:00,2014-07-30T12:42:00,2014-07-30T12:42:00,Groot,,Return to Owner
+4 years,A677443,Cat,Domestic Longhair Mix,Blue/White,2010-04-25T00:00:00,2014-05-10T16:10:00,2014-05-10T16:10:00,,,Adoption
+4 years,A684041,Dog,Labrador Retriever Mix,Black,2010-07-18T00:00:00,2014-08-26T19:20:00,2014-08-26T19:20:00,*Bree,,Adoption
+2 years,A668365,Dog,Rottweiler/Labrador Retriever,Black/Brown,2011-12-02T00:00:00,2014-01-14T18:40:00,2014-01-14T18:40:00,*Mason,,Adoption
+6 years,A579684,Dog,Labrador Retriever/Border Collie,Black,2008-07-17T00:00:00,2014-08-02T16:56:00,2014-08-02T16:56:00,Lilly,,Return to Owner
+3 years,A686697,Dog,Chihuahua Shorthair Mix,Tan/White,2011-08-25T00:00:00,2014-09-10T15:00:00,2014-09-10T15:00:00,Sandy Boy,,Adoption
+3 months,A680977,Dog,Jack Russell Terrier Mix,White/Tan,2014-02-10T00:00:00,2014-06-10T19:01:00,2014-06-10T19:01:00,,Suffering,Euthanasia
+4 years,A587990,Dog,Dachshund Mix,Black/White,2009-05-09T00:00:00,2013-10-20T13:19:00,2013-10-20T13:19:00,Cevrus,,Return to Owner
+3 years,A682192,Dog,German Shepherd Mix,Black/White,2011-06-25T00:00:00,2014-07-01T15:34:00,2014-07-01T15:34:00,,Partner,Transfer
+1 year,A627272,Cat,Domestic Shorthair Mix,Orange Tabby/White,2012-04-15T00:00:00,2014-03-01T18:04:00,2014-03-01T18:04:00,Odessa,,Adoption
+8 months,A663827,Dog,Labrador Retriever Mix,Brown,2013-01-29T00:00:00,2013-10-01T17:02:00,2013-10-01T17:02:00,,,Adoption
+6 years,A665813,Dog,Miniature Poodle Mix,Apricot,2007-10-23T00:00:00,2013-11-07T17:39:00,2013-11-07T17:39:00,*Carl,,Adoption
+13 years,A667327,Dog,Maltese Mix,White,2000-11-16T00:00:00,2013-11-16T13:31:00,2013-11-16T13:31:00,Lucy,,Return to Owner
+2 years,A672073,Dog,Dachshund Wirehair Mix,Black/Silver,2012-02-03T00:00:00,2014-02-13T16:48:00,2014-02-13T16:48:00,*Duke,Partner,Transfer
+4 years,A589009,Cat,Domestic Shorthair Mix,Black,2010-07-18T00:00:00,2014-12-15T19:17:00,2014-12-15T19:17:00,Rogue Momo,,Return to Owner
+11 years,A693245,Cat,Domestic Medium Hair Mix,Orange Tabby/White,2003-12-04T00:00:00,2014-12-04T18:34:00,2014-12-04T18:34:00,Billy,,Return to Owner
+2 months,A679579,Cat,Domestic Shorthair Mix,Brown Tabby/White,2014-04-16T00:00:00,2014-07-12T17:09:00,2014-07-12T17:09:00,*Suzie,Foster,Adoption
+4 months,A674688,Cat,Domestic Shorthair Mix,Black,2013-11-16T00:00:00,2014-03-25T19:23:00,2014-03-25T19:23:00,Poppy,,Adoption
+1 year,A675669,Dog,Queensland Heeler Mix,Blue Merle/Tan,2013-03-31T00:00:00,2014-04-06T12:37:00,2014-04-06T12:37:00,,,Adoption
+10 years,A665668,Cat,Domestic Shorthair Mix,White/Black,2003-10-21T00:00:00,2014-03-19T08:37:00,2014-03-19T08:37:00,Dylan,Foster,Adoption
+3 years,A688850,Dog,Dachshund/Beagle,White/Tricolor,2011-09-25T00:00:00,2014-09-27T14:10:00,2014-09-27T14:10:00,Darcey,,Adoption
+3 years,A684576,Dog,Chinese Crested Mix,White,2011-07-26T00:00:00,2014-07-28T11:33:00,2014-07-28T11:33:00,Pearl,,Return to Owner
+4 months,A685553,Dog,Pointer Mix,Black/White,2014-04-09T00:00:00,2014-08-10T17:14:00,2014-08-10T17:14:00,Bertha,,Return to Owner
+3 years,A681870,Dog,Staffordshire Mix,Buff/White,2011-06-21T00:00:00,2014-06-22T14:18:00,2014-06-22T14:18:00,Shug,,Return to Owner
+7 years,A693864,Dog,Yorkshire Terrier Mix,White/Gray,2007-12-15T00:00:00,2014-12-19T18:07:00,2014-12-19T18:07:00,,,Adoption
+3 months,A667007,Cat,Domestic Shorthair Mix,Black,2013-09-11T00:00:00,2013-12-18T16:16:00,2013-12-18T16:16:00,*Azure,Partner,Transfer
+2 months,A669181,Dog,Labrador Retriever Mix,Black/White,2013-10-16T00:00:00,2013-12-18T18:21:00,2013-12-18T18:21:00,,,Adoption
+9 months,A664666,Dog,Australian Cattle Dog Mix,Red Merle,2013-02-07T00:00:00,2013-11-11T16:51:00,2013-11-11T16:51:00,Red,,Return to Owner
+3 years,A691897,Other,Bat Mix,Brown,2011-11-11T00:00:00,2014-11-11T17:58:00,2014-11-11T17:58:00,,Rabies Risk,Euthanasia
+5 months,A675115,Cat,Domestic Shorthair Mix,Torbie,2013-09-23T00:00:00,2014-03-24T17:25:00,2014-03-24T17:25:00,,,Adoption
+1 year,A677948,Other,Raccoon Mix,Gray/Black,2013-05-01T00:00:00,2014-05-01T16:40:00,2014-05-01T16:40:00,,Rabies Risk,Euthanasia
+10 months,A652261,Dog,Siberian Husky,Cream/White,2013-01-22T00:00:00,2013-11-24T15:15:00,2013-11-24T15:15:00,Puffy,,Return to Owner
+2 months,A664442,Cat,Domestic Shorthair Mix,Black,2013-08-12T00:00:00,2013-10-20T16:58:00,2013-10-20T16:58:00,*Candy Corn,,Adoption
+3 years,A691861,Dog,Manchester Terrier Mix,Black/Brown,2011-11-11T00:00:00,2014-11-11T10:26:00,2014-11-11T10:26:00,,Suffering,Euthanasia
+3 years,A689499,Cat,Domestic Longhair Mix,White,2011-10-04T00:00:00,2014-10-09T16:33:00,2014-10-09T16:33:00,Kitty,,Adoption
+5 weeks,A666677,Cat,Domestic Shorthair Mix,Orange Tabby/White,2013-10-05T00:00:00,2013-11-09T08:53:00,2013-11-09T08:53:00,*Max,In Kennel,Died
+2 months,A674737,Cat,Domestic Shorthair Mix,Black,2014-03-15T00:00:00,2014-05-27T08:21:00,2014-05-27T08:21:00,*Byron,Foster,Adoption
+4 years,A693037,Dog,Boxer Mix,Brown Brindle,2010-12-01T00:00:00,2014-12-11T18:25:00,2014-12-11T18:25:00,Max,,Return to Owner
+9 months,A674564,Cat,Domestic Shorthair Mix,Torbie,2013-06-15T00:00:00,2014-03-17T11:31:00,2014-03-17T11:31:00,Sirus,Partner,Transfer
+1 year,A670692,Dog,Chihuahua Shorthair/Australian Cattle Dog,White/Brown,2012-07-12T00:00:00,2014-01-21T12:45:00,2014-01-21T12:45:00,*Paully,Partner,Transfer
+1 year,A672468,Dog,Labrador Retriever/Flat Coat Retriever,Black/Brown,2013-02-10T00:00:00,2014-06-17T18:57:00,2014-06-17T18:57:00,Reed,,Adoption
+1 week,A676440,Cat,Domestic Shorthair Mix,Brown Tabby,2014-04-03T00:00:00,2014-04-10T11:39:00,2014-04-10T11:39:00,,Partner,Transfer
+2 months,A662822,Cat,Domestic Shorthair Mix,Tortie,2013-08-16T00:00:00,2013-11-06T08:31:00,2013-11-06T08:31:00,*Kera,Partner,Transfer
+1 year,A668535,Dog,Miniature Pinscher Mix,Black/Tan,2012-12-04T00:00:00,2013-12-08T18:29:00,2013-12-08T18:29:00,Beau,,Adoption
+4 weeks,A677216,Cat,Domestic Shorthair Mix,Black,2014-03-21T00:00:00,2014-04-21T18:03:00,2014-04-21T18:03:00,,Partner,Transfer
+6 months,A682646,Other,Bat Mix,Brown,2013-12-30T00:00:00,2014-07-01T09:42:00,2014-07-01T09:42:00,,,Disposal
+2 months,A672808,Dog,Border Collie Mix,Black/White,2013-12-17T00:00:00,2014-02-21T17:26:00,2014-02-21T17:26:00,Barack,,Adoption
+1 week,A687041,Cat,Domestic Shorthair Mix,Torbie,2014-08-23T00:00:00,2014-08-30T14:38:00,2014-08-30T14:38:00,,Partner,Transfer
+3 years,A693991,Dog,Labrador Retriever/German Shepherd,Tan,2011-12-18T00:00:00,2014-12-22T16:48:00,2014-12-22T16:48:00,Oso,,Return to Owner
+1 month,A689349,Cat,Siamese Mix,Tortie Point,2014-08-26T00:00:00,2014-10-14T14:56:00,2014-10-14T14:56:00,*Michonne,Partner,Transfer
+6 years,A683111,Dog,German Shepherd Mix,Brown/Black,2008-07-29T00:00:00,2014-10-20T13:01:00,2014-10-20T13:01:00,Bonnie,,Return to Owner
+2 years,A683534,Dog,Labrador Retriever/Catahoula,Black Brindle,2012-07-11T00:00:00,2014-07-19T17:50:00,2014-07-19T17:50:00,Kevin,,Adoption
+3 years,A673115,Dog,Yorkshire Terrier,Black/Red,2011-02-19T00:00:00,2014-06-05T16:34:00,2014-06-05T16:34:00,Minnie,Partner,Transfer
+10 months,A667884,Dog,Miniature Schnauzer,Black/White,2013-01-24T00:00:00,2013-11-28T12:01:00,2013-11-28T12:01:00,,Partner,Transfer
+1 year,A668549,Cat,Siamese Mix,Flame Point,2012-12-04T00:00:00,2013-12-09T07:19:00,2013-12-09T07:19:00,*Dasher,Partner,Transfer
+8 years,A665481,Dog,Chihuahua Shorthair Mix,Tan,2005-10-18T00:00:00,2013-10-29T16:06:00,2013-10-29T16:06:00,,Partner,Transfer
+9 months,A690854,Dog,Australian Shepherd/English Springer Spaniel,Brown Brindle/White,2014-01-27T00:00:00,2014-11-07T17:10:00,2014-11-07T17:10:00,Khaleesi,,Return to Owner
+1 year,A635698,Cat,Domestic Medium Hair Mix,Black,2012-06-26T00:00:00,2013-10-14T16:03:00,2013-10-14T16:03:00,*Taco,,Adoption
+3 months,A687495,Cat,Domestic Shorthair Mix,Black,2014-05-21T00:00:00,2014-09-06T09:00:00,2014-09-06T09:00:00,,SCRP,Transfer
+3 months,A664070,Cat,Domestic Shorthair Mix,White/Blue,2013-07-06T00:00:00,2013-10-09T13:15:00,2013-10-09T13:15:00,,Partner,Transfer
+2 years,A688869,Dog,German Shepherd Mix,Black/Tan,2012-03-26T00:00:00,2014-09-26T12:09:00,2014-09-26T12:09:00,Max,,Return to Owner
+3 years,A680574,Dog,Labrador Retriever/Border Collie,Black/White,2011-06-04T00:00:00,2014-10-14T16:38:00,2014-10-14T16:38:00,*Bowie,,Adoption
+8 months,A668908,Cat,Domestic Shorthair Mix,White/Blue Tabby,2013-04-11T00:00:00,2013-12-12T13:14:00,2013-12-12T13:14:00,Hero,,Return to Owner
+2 years,A669944,Dog,Beagle Mix,Tan/White,2011-12-30T00:00:00,2014-01-05T14:41:00,2014-01-05T14:41:00,Logan,Partner,Transfer
+2 weeks,A678735,Dog,Chihuahua Shorthair/Jack Russell Terrier,White,2014-05-05T00:00:00,2014-05-24T08:13:00,2014-05-24T08:13:00,Buddy,Partner,Transfer
+2 months,A672237,Dog,Boxer/Catahoula,Red/White,2013-12-15T00:00:00,2014-02-24T14:28:00,2014-02-24T14:28:00,*Tina,,Adoption
+2 years,A668499,Dog,Rat Terrier/Chihuahua Shorthair,White/Tan,2011-12-04T00:00:00,2013-12-09T15:53:00,2013-12-09T15:53:00,,Partner,Transfer
+2 years,A683997,Dog,Pit Bull Mix,Black/White,2012-07-18T00:00:00,2014-08-18T12:28:00,2014-08-18T12:28:00,Knight,Behavior,Euthanasia
+2 years,A693392,Dog,Bull Terrier,White,2012-12-07T00:00:00,2014-12-11T14:40:00,2014-12-11T14:40:00,,Partner,Transfer
+2 years,A668683,Cat,Domestic Shorthair Mix,Black/White,2011-12-07T00:00:00,2013-12-13T11:43:00,2013-12-13T11:43:00,*Joe,,Adoption
+3 years,A689399,Dog,German Shepherd Mix,Black,2011-10-03T00:00:00,2014-10-05T17:51:00,2014-10-05T17:51:00,Jax,,Return to Owner
+8 years,A676213,Cat,Domestic Shorthair Mix,Calico,2006-04-06T00:00:00,2014-04-11T16:00:00,2014-04-11T16:00:00,Buddy Buddy,Partner,Transfer
+1 year,A664266,Dog,Chihuahua Shorthair Mix,Buff,2012-04-01T00:00:00,2013-10-05T15:06:00,2013-10-05T15:06:00,,Partner,Transfer
+5 years,A674396,Cat,Siamese Mix,Tortie Point,2009-03-12T00:00:00,2014-03-16T16:07:00,2014-03-16T16:07:00,*Bonnie,Partner,Transfer
+2 months,A686214,Cat,Domestic Shorthair Mix,White/Black,2014-07-12T00:00:00,2014-10-03T15:56:00,2014-10-03T15:56:00,*Sam,Partner,Transfer
+1 year,A683238,Cat,Domestic Shorthair Mix,Cream Tabby,2013-07-08T00:00:00,2014-08-06T14:37:00,2014-08-06T14:37:00,*Adam,Partner,Transfer
+2 years,A669641,Dog,Australian Kelpie Mix,Tan,2011-12-24T00:00:00,2014-01-03T14:36:00,2014-01-03T14:36:00,Hannibal,,Return to Owner
+4 months,A680461,Cat,Domestic Shorthair Mix,White/Black,2014-05-03T00:00:00,2014-09-11T07:53:00,2014-09-11T07:53:00,*Georgia,Foster,Adoption
+2 months,A677282,Cat,Domestic Shorthair Mix,Black,2014-03-20T00:00:00,2014-05-24T14:46:00,2014-05-24T14:46:00,*Castor,,Adoption
+1 year,A690375,Dog,Pit Bull Mix,Brown Brindle,2013-10-19T00:00:00,2014-11-21T17:10:00,2014-11-21T17:10:00,Bruce Willis,,Adoption
+8 months,A665145,Cat,Domestic Shorthair Mix,Cream Tabby,2013-04-16T00:00:00,2013-12-16T17:32:00,2013-12-16T17:32:00,*Stefan,,Adoption
+1 year,A668172,Dog,Dachshund Mix,Tan/White,2012-12-04T00:00:00,2013-12-05T18:55:00,2013-12-05T18:55:00,,,Adoption
+1 year,A686795,Cat,Domestic Shorthair Mix,Blue,2013-02-27T00:00:00,2014-08-27T18:20:00,2014-08-27T18:20:00,,Partner,Transfer
+5 weeks,A688059,Cat,Domestic Shorthair Mix,Brown Tabby,2014-08-13T00:00:00,2014-09-17T08:54:00,2014-09-17T08:54:00,*Tina,Suffering,Euthanasia
+2 months,A688519,Cat,Domestic Shorthair Mix,Cream Tabby,2014-07-29T00:00:00,2014-10-05T14:42:00,2014-10-05T14:42:00,Sage,,Adoption
+8 months,A668942,Dog,Australian Cattle Dog Mix,Red/Red Tick,2013-04-12T00:00:00,2013-12-12T19:47:00,2013-12-12T19:47:00,Leader,,Return to Owner
+1 year,A673851,Dog,Queensland Heeler/Pit Bull,White/Tan,2013-04-03T00:00:00,2014-06-26T09:02:00,2014-06-26T09:02:00,*Lily,Aggressive,Euthanasia
+2 years,A688958,Dog,Australian Cattle Dog Mix,Black/White,2012-09-27T00:00:00,2014-09-29T12:37:00,2014-09-29T12:37:00,Cleo,,Adoption
+2 years,A682075,Cat,Domestic Shorthair Mix,Brown Tabby,2012-06-24T00:00:00,2014-06-25T09:00:00,2014-06-25T09:00:00,,SCRP,Transfer
+1 year,A679737,Cat,Domestic Medium Hair Mix,Black/White,2013-05-25T00:00:00,2014-05-26T18:12:00,2014-05-26T18:12:00,,SCRP,Transfer
+3 weeks,A679717,Cat,Domestic Shorthair Mix,Torbie,2014-05-03T00:00:00,2014-05-25T13:48:00,2014-05-25T13:48:00,,Partner,Transfer
+10 years,A672589,Cat,Domestic Medium Hair Mix,Orange Tabby,2004-02-13T00:00:00,2014-02-13T14:31:00,2014-02-13T14:31:00,,Suffering,Euthanasia
+3 months,A672516,Cat,Domestic Shorthair Mix,Brown Tabby,2013-11-11T00:00:00,2014-02-12T15:39:00,2014-02-12T15:39:00,,SCRP,Transfer
+2 months,A680307,Dog,Australian Kelpie Mix,Black/White,2014-06-01T00:00:00,2014-08-10T17:29:00,2014-08-10T17:29:00,*George,Offsite,Adoption
+2 months,A664461,Dog,Dachshund Wirehair Mix,Tan,2013-07-12T00:00:00,2013-10-09T17:31:00,2013-10-09T17:31:00,,,Adoption
+2 years,A616640,Dog,Pit Bull Mix,Chocolate/White,2010-12-27T00:00:00,2013-12-02T15:49:00,2013-12-02T15:49:00,*Joy,,Return to Owner
+2 years,A693908,Dog,Shih Tzu Mix,White/Brown,2012-12-16T00:00:00,2014-12-19T11:46:00,2014-12-19T11:46:00,,Partner,Transfer
+1 year,A666154,Cat,Domestic Shorthair Mix,Calico,2012-10-28T00:00:00,2013-12-27T13:15:00,2013-12-27T13:15:00,Gizmo,,Adoption
+1 year,A691302,Dog,Great Dane/Anatol Shepherd,Black/White,2013-11-02T00:00:00,2014-11-06T18:12:00,2014-11-06T18:12:00,*Vallee,,Adoption
+1 year,A664959,Dog,Labrador Retriever Mix,Black,2012-10-11T00:00:00,2013-10-14T17:06:00,2013-10-14T17:06:00,,Partner,Transfer
+4 years,A678646,Dog,Chihuahua Longhair Mix,Red/White,2010-05-11T00:00:00,2014-05-12T11:53:00,2014-05-12T11:53:00,Q Ball,,Return to Owner
+8 months,A669548,Dog,Manchester Terrier/Chihuahua Shorthair,Tan,2013-04-22T00:00:00,2013-12-28T18:12:00,2013-12-28T18:12:00,Paloma,Partner,Transfer
+2 years,A675350,Dog,Golden Retriever/Great Pyrenees,Cream,2012-03-26T00:00:00,2014-03-28T15:46:00,2014-03-28T15:46:00,Carlie,,Adoption
+3 years,A675927,Dog,Shiba Inu Mix,Tan,2011-04-02T00:00:00,2014-04-04T14:52:00,2014-04-04T14:52:00,Tee-Nee,,Return to Owner
+2 months,A681365,Dog,Labrador Retriever Mix,Brown Brindle,2014-04-15T00:00:00,2014-06-19T18:30:00,2014-06-19T18:30:00,,,Adoption
+1 year,A670830,Cat,Domestic Shorthair Mix,Torbie,2013-01-14T00:00:00,2014-01-20T12:21:00,2014-01-20T12:21:00,*Baby,,Adoption
+2 months,A664157,Dog,Chihuahua Shorthair Mix,Tricolor,2013-08-09T00:00:00,2013-10-11T17:30:00,2013-10-11T17:30:00,Ponyo,Foster,Adoption
+8 months,A674282,Cat,Domestic Shorthair Mix,Brown Tabby,2013-07-11T00:00:00,2014-04-08T12:24:00,2014-04-08T12:24:00,*Bobby,,Adoption
+3 weeks,A683186,Cat,Domestic Shorthair Mix,White/Blue,2014-06-23T00:00:00,2014-07-17T18:09:00,2014-07-17T18:09:00,,Partner,Transfer
+2 months,A691275,Cat,Domestic Shorthair Mix,Brown Tabby,2014-09-25T00:00:00,2014-12-08T17:32:00,2014-12-08T17:32:00,*Cinnamon,,Adoption
+5 years,A674726,Cat,Domestic Shorthair Mix,Blue/White,2009-03-17T00:00:00,2014-03-25T17:33:00,2014-03-25T17:33:00,Mittens,,Return to Owner
+2 months,A685949,Cat,Domestic Medium Hair Mix,Black/White,2014-05-23T00:00:00,2014-08-20T16:54:00,2014-08-20T16:54:00,*Lexi,,Adoption
+8 months,A670892,Cat,Domestic Medium Hair Mix,Black/White,2013-05-15T00:00:00,2014-01-25T12:42:00,2014-01-25T12:42:00,*Faith,,Adoption
+2 years,A671102,Dog,Cardigan Welsh Corgi Mix,Tricolor,2012-01-18T00:00:00,2014-01-22T17:11:00,2014-01-22T17:11:00,,Partner,Transfer
+2 years,A655092,Dog,Flat Coat Retriever Mix,Black,2011-11-28T00:00:00,2014-01-01T12:50:00,2014-01-01T12:50:00,*Smiley,,Adoption
+8 years,A681678,Dog,Siberian Husky Mix,Sable,2006-06-19T00:00:00,2014-06-30T19:30:00,2014-06-30T19:30:00,Saja,,Adoption
+2 years,A678719,Dog,Chihuahua Shorthair Mix,Chocolate/White,2012-05-12T00:00:00,2014-05-20T18:39:00,2014-05-20T18:39:00,Minnie,,Adoption
+2 years,A667109,Dog,American Bulldog/Labrador Retriever,Black/White,2011-11-12T00:00:00,2013-12-11T12:50:00,2013-12-11T12:50:00,Hank,,Adoption
+6 months,A678198,Cat,Domestic Longhair Mix,Tortie,2013-11-05T00:00:00,2014-05-17T11:29:00,2014-05-17T11:29:00,Sassy,Partner,Transfer
+7 months,A694129,Dog,Chihuahua Shorthair Mix,Brown,2014-05-14T00:00:00,2014-12-20T17:53:00,2014-12-20T17:53:00,Bear,,Return to Owner
+5 months,A686804,Dog,Dachshund Mix,Red/White,2014-05-05T00:00:00,2014-10-25T12:12:00,2014-10-25T12:12:00,Buster,Partner,Transfer
+1 month,A679665,Dog,German Shepherd Mix,Black/Brown,2014-04-20T00:00:00,2014-06-17T13:21:00,2014-06-17T13:21:00,,Partner,Transfer
+3 weeks,A689268,Cat,Domestic Shorthair Mix,Black/White,2014-09-09T00:00:00,2014-10-01T15:19:00,2014-10-01T15:19:00,,Partner,Transfer
+2 months,A679696,Cat,Domestic Shorthair Mix,Torbie,2014-04-24T00:00:00,2014-07-14T18:08:00,2014-07-14T18:08:00,*Jenna,,Adoption
+1 year,A682837,Cat,Domestic Shorthair Mix,Blue Tabby,2013-07-03T00:00:00,2014-07-06T09:00:00,2014-07-06T09:00:00,Trouble,SCRP,Transfer
+3 days,A681531,Cat,Domestic Longhair Mix,Black,2014-06-15T00:00:00,2014-06-18T12:50:00,2014-06-18T12:50:00,,Partner,Transfer
+9 months,A676170,Cat,Domestic Shorthair Mix,Orange Tabby,2013-07-05T00:00:00,2014-04-09T18:49:00,2014-04-09T18:49:00,Chuy,,Adoption
+1 year,A688321,Cat,Domestic Shorthair Mix,Orange Tabby/White,2013-09-18T00:00:00,2014-09-21T18:14:00,2014-09-21T18:14:00,*Jenny,Suffering,Euthanasia
+2 years,A678650,Cat,Siamese Mix,Seal Point,2012-05-13T00:00:00,2014-05-15T16:19:00,2014-05-15T16:19:00,Evans,,Return to Owner
+1 year,A668863,Dog,Pit Bull Mix,White/Black,2012-12-10T00:00:00,2014-02-22T12:09:00,2014-02-22T12:09:00,Emma,Foster,Adoption
+3 months,A686466,Cat,Domestic Shorthair Mix,Brown Tabby,2014-04-30T00:00:00,2014-08-23T09:00:00,2014-08-23T09:00:00,,SCRP,Transfer
+2 years,A663740,Dog,Anatol Shepherd Mix,Brown/White,2011-09-23T00:00:00,2013-10-13T15:28:00,2013-10-13T15:28:00,*Sally,,Adoption
+3 months,A679923,Cat,Domestic Shorthair Mix,Brown Tabby,2014-04-11T00:00:00,2014-07-14T18:09:00,2014-07-14T18:09:00,Tifa,,Adoption
+1 year,A692524,Dog,Yorkshire Terrier Mix,Brown/White,2013-11-21T00:00:00,2014-11-26T14:36:00,2014-11-26T14:36:00,,,Adoption
+2 days,A680145,Dog,Labrador Retriever Mix,Black/White,2014-05-29T00:00:00,2014-05-31T11:22:00,2014-05-31T11:22:00,,Partner,Transfer
+4 months,A676607,Dog,Basenji/Chihuahua Longhair,Red/White,2013-11-16T00:00:00,2014-04-16T17:54:00,2014-04-16T17:54:00,Snickers,,Adoption
+2 years,A668405,Cat,Domestic Shorthair Mix,Orange Tabby/White,2011-12-03T00:00:00,2013-12-04T14:32:00,2013-12-04T14:32:00,Ceelo,,Return to Owner
+4 months,A669603,Cat,Siamese Mix,Flame Point,2013-08-23T00:00:00,2013-12-23T17:27:00,2013-12-23T17:27:00,*Gimpy Cb,Suffering,Euthanasia
+8 years,A463218,Dog,Basset Hound,Tricolor,2005-09-02T00:00:00,2014-03-18T18:48:00,2014-03-18T18:48:00,Dixie,Partner,Transfer
+1 year,A668923,Dog,Blue Lacy Mix,Blue,2012-12-11T00:00:00,2014-06-12T19:06:00,2014-06-12T19:06:00,*Happy,,Adoption
+2 years,A691380,Dog,Miniature Poodle Mix,White,2012-11-03T00:00:00,2014-11-24T14:22:00,2014-11-24T14:22:00,*Aldo,,Adoption
+2 days,A682002,Cat,Domestic Shorthair Mix,Calico,2014-06-20T00:00:00,2014-06-22T17:36:00,2014-06-22T17:36:00,,Partner,Transfer
+2 months,A685147,Cat,Domestic Shorthair Mix,Brown Tabby/White,2014-07-07T00:00:00,2014-09-08T15:23:00,2014-09-08T15:23:00,Luke,Foster,Adoption
+3 days,A675482,Cat,Domestic Shorthair Mix,Blue/White,2014-03-25T00:00:00,2014-03-28T13:09:00,2014-03-28T13:09:00,,Partner,Transfer
+1 year,A669791,Cat,Domestic Shorthair Mix,Tortie,2012-12-27T00:00:00,2013-12-28T16:22:00,2013-12-28T16:22:00,,SCRP,Transfer
+1 year,A689965,Cat,Domestic Shorthair Mix,Brown Tabby,2013-10-12T00:00:00,2014-10-13T10:53:00,2014-10-13T10:53:00,,Suffering,Euthanasia
+7 months,A688158,Cat,Domestic Medium Hair Mix,Torbie,2014-02-15T00:00:00,2014-09-23T09:00:00,2014-09-23T09:00:00,,SCRP,Transfer
+1 month,A688809,Cat,Domestic Shorthair Mix,Blue,2014-08-17T00:00:00,2014-09-29T17:51:00,2014-09-29T17:51:00,,Partner,Transfer
+1 year,A667834,Dog,Australian Cattle Dog Mix,Blue Tick/Brown,2013-03-23T00:00:00,2014-11-29T13:50:00,2014-11-29T13:50:00,Lucky,,Adoption
+1 year,A668372,Dog,Pit Bull Mix,Tan,2013-01-08T00:00:00,2014-01-12T15:20:00,2014-01-12T15:20:00,*Greta,,Adoption
+2 years,A693282,Dog,Staffordshire Mix,Chocolate,2012-12-05T00:00:00,2014-12-07T18:26:00,2014-12-07T18:26:00,Sampson,,Return to Owner
+1 year,A675125,Cat,Domestic Shorthair Mix,Blue Tabby,2013-03-23T00:00:00,2014-03-23T16:18:00,2014-03-23T16:18:00,,Suffering,Euthanasia
+2 years,A685014,Dog,Catahoula/Australian Cattle Dog,Black,2012-08-01T00:00:00,2014-08-10T12:20:00,2014-08-10T12:20:00,Eli,Partner,Transfer
+4 years,A678998,Dog,Pit Bull Mix,Blue,2010-05-15T00:00:00,2014-05-15T17:41:00,2014-05-15T17:41:00,Rain,,Return to Owner
+3 weeks,A689193,Cat,Domestic Shorthair Mix,Blue Tabby,2014-09-08T00:00:00,2014-09-30T14:11:00,2014-09-30T14:11:00,,Suffering,Euthanasia
+3 weeks,A683797,Cat,Domestic Shorthair Mix,Brown Tabby,2014-06-23T00:00:00,2014-07-15T16:37:00,2014-07-15T16:37:00,,Partner,Transfer
+2 years,A691815,Dog,Pug/Beagle,Fawn,2012-11-10T00:00:00,2014-12-06T12:27:00,2014-12-06T12:27:00,*Maddy,,Adoption
+4 months,A665313,Dog,Brittany Mix,Chocolate/White,2013-06-16T00:00:00,2013-10-21T17:20:00,2013-10-21T17:20:00,Leeloo,,Adoption
+8 years,A665091,Dog,Chihuahua Shorthair Mix,Brown,2005-10-13T00:00:00,2013-10-23T11:23:00,2013-10-23T11:23:00,Coco,Partner,Transfer
+2 years,A678823,Cat,Domestic Shorthair Mix,Brown Tabby,2012-05-13T00:00:00,2014-05-13T08:00:00,2014-05-13T08:00:00,,SCRP,Transfer
+5 years,A627604,Cat,Snowshoe/Domestic Shorthair,White/Seal Point,2009-05-19T00:00:00,2014-11-20T12:22:00,2014-11-20T12:22:00,*S'Mores,Partner,Transfer
+1 year,A688096,Cat,Domestic Shorthair Mix,White,2013-03-14T00:00:00,2014-09-28T18:26:00,2014-09-28T18:26:00,Khloe,,Adoption
+7 years,A675208,Dog,German Shepherd Mix,Tan/Black,2007-03-25T00:00:00,2014-04-04T18:06:00,2014-04-04T18:06:00,Dollar,,Return to Owner
+2 years,A622128,Dog,Boxer Mix,Brown Brindle/White,2012-02-09T00:00:00,2014-05-23T15:00:00,2014-05-23T15:00:00,Ginger,Foster,Adoption
+2 years,A673768,Other,Rat,Black/White,2012-03-02T00:00:00,2014-03-02T10:09:00,2014-03-02T10:09:00,Toto,Suffering,Euthanasia
+1 year,A671137,Dog,Labrador Retriever Mix,Tan/White,2013-01-23T00:00:00,2014-01-26T18:20:00,2014-01-26T18:20:00,Charlie,,Adoption
+3 years,A679292,Cat,Domestic Shorthair Mix,Black/White,2011-05-19T00:00:00,2014-05-22T18:38:00,2014-05-22T18:38:00,,At Vet,Died
+5 days,A687682,Cat,Domestic Shorthair Mix,Blue Tabby,2014-09-03T00:00:00,2014-09-08T18:53:00,2014-09-08T18:53:00,,Partner,Transfer
+5 years,A647491,Dog,Lhasa Apso Mix,Black/White,2009-02-11T00:00:00,2014-09-14T13:11:00,2014-09-14T13:11:00,Loverboy,,Adoption
+7 years,A676362,Dog,Samoyed Mix,White,2007-04-08T00:00:00,2014-04-08T17:08:00,2014-04-08T17:08:00,Rei,,Return to Owner
+1 month,A689146,Cat,Domestic Shorthair Mix,Tortie/Calico,2014-08-21T00:00:00,2014-10-01T07:54:00,2014-10-01T07:54:00,,Rabies Risk,Euthanasia
+8 months,A667897,Dog,Labrador Retriever Mix,Black,2013-03-25T00:00:00,2013-11-26T18:22:00,2013-11-26T18:22:00,Layla,,Return to Owner
+3 weeks,A679452,Cat,Domestic Shorthair Mix,Brown Tabby,2014-04-29T00:00:00,2014-05-21T12:35:00,2014-05-21T12:35:00,,Partner,Transfer
+2 months,A674929,Cat,Domestic Shorthair Mix,Brown Tabby/White,2014-02-13T00:00:00,2014-04-26T18:17:00,2014-04-26T18:17:00,*Sugar,Foster,Adoption
+4 weeks,A680094,Cat,Domestic Shorthair,Black/White,2014-04-29T00:00:00,2014-05-29T17:54:00,2014-05-29T17:54:00,,Suffering,Euthanasia
+9 years,A467387,Dog,Boxer Mix,Red/White,2004-04-07T00:00:00,2014-03-19T15:17:00,2014-03-19T15:17:00,Princess,Behavior,Euthanasia
+6 years,A668522,Dog,Chihuahua Shorthair Mix,Red,2007-12-04T00:00:00,2013-12-14T19:01:00,2013-12-14T19:01:00,Taquita,,Return to Owner
+9 months,A691420,Dog,Bruss Griffon Mix,Buff,2014-02-04T00:00:00,2014-11-08T17:49:00,2014-11-08T17:49:00,,,Adoption
+2 months,A683657,Cat,Domestic Shorthair Mix,Blue Tabby,2014-04-28T00:00:00,2014-07-17T17:55:00,2014-07-17T17:55:00,Spruce,,Adoption
+4 years,A686467,Dog,Catahoula Mix,White/Tan,2010-08-22T00:00:00,2014-09-27T17:29:00,2014-09-27T17:29:00,Duke,,Adoption
+2 years,A668746,Cat,Domestic Medium Hair Mix,Blue Tabby,2011-12-08T00:00:00,2013-12-10T18:17:00,2013-12-10T18:17:00,Luckey,,Adoption
+1 year,A691990,Dog,Labrador Retriever Mix,Yellow/White,2013-11-13T00:00:00,2014-11-30T14:21:00,2014-11-30T14:21:00,*Lucy,Partner,Transfer
+4 months,A687017,Cat,Domestic Shorthair Mix,Orange Tabby/White,2014-04-15T00:00:00,2014-08-31T09:00:00,2014-08-31T09:00:00,,SCRP,Transfer
+1 year,A675462,Cat,Domestic Shorthair Mix,Black,2013-03-28T00:00:00,2014-04-06T14:27:00,2014-04-06T14:27:00,Pia,,Adoption
+1 year,A636746,Dog,German Shepherd Mix,Brown Brindle/White,2012-04-24T00:00:00,2014-03-29T16:51:00,2014-03-29T16:51:00,Animal,,Return to Owner
+6 months,A687417,Dog,Chihuahua Shorthair/Miniature Pinscher,Tan/Black,2014-03-04T00:00:00,2014-09-08T17:28:00,2014-09-08T17:28:00,Chico,,Adoption
+10 years,A678398,Dog,Rottweiler Mix,Black/Tan,2004-05-08T00:00:00,2014-05-08T16:10:00,2014-05-08T16:10:00,Unique,Suffering,Euthanasia
+3 months,A668328,Cat,Domestic Shorthair Mix,Brown Tabby,2013-08-20T00:00:00,2013-12-07T15:38:00,2013-12-07T15:38:00,*Sophie,,Adoption
+1 year,A671160,Cat,Domestic Shorthair Mix,Calico,2013-01-19T00:00:00,2014-01-22T15:10:00,2014-01-22T15:10:00,,SCRP,Transfer
+7 months,A665084,Cat,Domestic Shorthair Mix,Tortie,2013-02-13T00:00:00,2013-10-14T16:05:00,2013-10-14T16:05:00,,SCRP,Transfer
+1 month,A669010,Dog,Border Collie/Labrador Retriever,Black/White,2013-10-12T00:00:00,2013-12-12T18:16:00,2013-12-12T18:16:00,,Partner,Transfer
+8 months,A668745,Dog,Black/Tan Hound/German Shepherd,Black/Tan,2013-04-08T00:00:00,2013-12-19T15:05:00,2013-12-19T15:05:00,*Parker,Partner,Transfer
+4 years,A616444,Dog,Labrador Retriever Mix,Yellow,2009-12-22T00:00:00,2014-11-14T15:12:00,2014-11-14T15:12:00,Springdale,,Return to Owner
+1 year,A680680,Dog,Miniature Poodle/Cocker Spaniel,Tan,2012-12-06T00:00:00,2014-06-17T16:55:00,2014-06-17T16:55:00,Rufus,,Return to Owner
+1 month,A689184,Dog,Golden Retriever Mix,Brown,2014-08-30T00:00:00,2014-10-25T12:47:00,2014-10-25T12:47:00,Pumpkin,Foster,Adoption
+12 years,A692466,Dog,Miniature Poodle Mix,White,2002-11-21T00:00:00,2014-11-28T14:01:00,2014-11-28T14:01:00,*Smith,Partner,Transfer
+1 month,A667424,Dog,German Shepherd Mix,Black/Tan,2013-10-01T00:00:00,2013-11-19T18:59:00,2013-11-19T18:59:00,,Partner,Transfer
+7 years,A678574,Dog,Shih Tzu,Black/White,2007-05-10T00:00:00,2014-05-20T14:29:00,2014-05-20T14:29:00,Victoria,Partner,Transfer
+4 months,A689634,Cat,Domestic Shorthair Mix,Black/White,2014-06-07T00:00:00,2014-10-09T09:00:00,2014-10-09T09:00:00,,SCRP,Transfer
+3 weeks,A688598,Cat,Domestic Shorthair Mix,Tortie,2014-08-30T00:00:00,2014-09-21T13:21:00,2014-09-21T13:21:00,,Partner,Transfer
+2 years,A680868,Cat,Domestic Longhair Mix,Orange Tabby/White,2012-06-09T00:00:00,2014-06-11T19:03:00,2014-06-11T19:03:00,,SCRP,Transfer
+2 years,A677845,Dog,German Shepherd Mix,Black/Brown,2012-04-30T00:00:00,2014-05-10T18:46:00,2014-05-10T18:46:00,Archie,,Return to Owner
+14 years,A659515,Dog,Vizsla,Red,1999-07-26T00:00:00,2014-02-12T17:11:00,2014-02-12T17:11:00,Tango,,Return to Owner
+2 months,A679031,Cat,Domestic Shorthair Mix,Orange Tabby,2014-03-15T00:00:00,2014-05-31T16:11:00,2014-05-31T16:11:00,*Pete,,Adoption
+1 year,A622128,Dog,Boxer Mix,Brown Brindle/White,2012-02-09T00:00:00,2014-01-19T14:43:00,2014-01-19T14:43:00,Ginger,,Adoption
+3 years,A668834,Dog,Pomeranian Mix,White/Brown,2010-12-10T00:00:00,2013-12-10T14:51:00,2013-12-10T14:51:00,Snow White,,Adoption
+14 years,A680340,Dog,Dachshund,Red/White,2000-06-01T00:00:00,2014-06-03T12:26:00,2014-06-03T12:26:00,Winston,Partner,Transfer
+1 year,A665666,Cat,Domestic Shorthair Mix,Black,2012-10-21T00:00:00,2013-12-27T15:49:00,2013-12-27T15:49:00,*Teddy,Partner,Transfer
+6 months,A674361,Other,Bat Mix,Brown,2013-09-11T00:00:00,2014-03-16T12:09:00,2014-03-16T12:09:00,,,Disposal
+1 year,A684011,Cat,Domestic Shorthair Mix,Brown Tabby,2013-07-18T00:00:00,2014-07-20T09:00:00,2014-07-20T09:00:00,,SCRP,Transfer
+1 year,A668442,Dog,Vizsla Mix,Red/White,2012-06-04T00:00:00,2014-03-09T14:43:00,2014-03-09T14:43:00,*Myrtle,,Adoption
+1 month,A680380,Cat,Domestic Shorthair Mix,Brown Tabby,2014-05-11T00:00:00,2014-07-11T16:52:00,2014-07-11T16:52:00,,In Foster,Died
+1 year,A673828,Dog,Chihuahua Shorthair Mix,Red/White,2012-09-03T00:00:00,2014-03-21T17:16:00,2014-03-21T17:16:00,*Petey,,Adoption
+7 years,A687606,Dog,Pit Bull Mix,Tan/White,2007-09-07T00:00:00,2014-09-11T17:27:00,2014-09-11T17:27:00,Maryjane,,Adoption
+1 week,A685282,Cat,Domestic Shorthair Mix,Cream Tabby,2014-07-29T00:00:00,2014-08-05T12:47:00,2014-08-05T12:47:00,,Partner,Transfer
+5 months,A663914,Dog,Labrador Retriever/Flat Coat Retriever,Black,2013-07-11T00:00:00,2013-12-18T16:43:00,2013-12-18T16:43:00,Kona,,Adoption
+1 year,A684441,Cat,Domestic Shorthair Mix,Brown Tabby/White,2013-07-23T00:00:00,2014-07-23T17:00:00,2014-07-23T17:00:00,,Suffering,Euthanasia
+4 years,A691384,Dog,Greater Swiss Mountain Dog,Black/Tricolor,2010-11-03T00:00:00,2014-11-04T16:41:00,2014-11-04T16:41:00,Hoss,,Return to Owner
+3 weeks,A681828,Cat,Domestic Shorthair Mix,Black,2014-05-29T00:00:00,2014-06-20T18:28:00,2014-06-20T18:28:00,,Partner,Transfer
+14 years,A674522,Dog,Miniature Schnauzer Mix,Silver/Tan,2000-03-15T00:00:00,2014-03-15T18:40:00,2014-03-15T18:40:00,Pepper,,Return to Owner
+4 years,A686467,Dog,Catahoula Mix,White/Tan,2010-08-22T00:00:00,2014-11-22T19:37:00,2014-11-22T19:37:00,Duke,,Adoption
+3 years,A681910,Dog,Boxer Mix,Brown/White,2011-06-21T00:00:00,2014-06-26T12:09:00,2014-06-26T12:09:00,*Nash,Partner,Transfer
+1 year,A687060,Dog,Pit Bull Mix,Blue/White,2013-03-02T00:00:00,2014-10-01T14:24:00,2014-10-01T14:24:00,Pablo,,Adoption
+3 years,A678865,Dog,Chihuahua Shorthair Mix,Black/White,2011-05-13T00:00:00,2014-12-09T15:56:00,2014-12-09T15:56:00,Mila,Partner,Transfer
+2 years,A683304,Dog,Labrador Retriever,Chocolate,2012-07-09T00:00:00,2014-07-17T15:18:00,2014-07-17T15:18:00,Jc,Partner,Transfer
+1 year,A681551,Dog,Siberian Husky,Red/White,2013-06-18T00:00:00,2014-06-22T18:39:00,2014-06-22T18:39:00,Brodie,,Adoption
+4 years,A608107,Dog,Catahoula Mix,Black/White,2010-08-18T00:00:00,2014-10-25T17:15:00,2014-10-25T17:15:00,Otis,,Return to Owner
+3 months,A691754,Dog,Pit Bull Mix,White/Black,2014-08-08T00:00:00,2014-12-06T15:49:00,2014-12-06T15:49:00,*Lolita,Partner,Transfer
+3 years,A667798,Dog,Shih Tzu Mix,White/White,2010-11-23T00:00:00,2013-11-23T15:59:00,2013-11-23T15:59:00,Henry Jones,Partner,Transfer
+2 weeks,A688627,Cat,Domestic Shorthair Mix,Cream Tabby,2014-09-04T00:00:00,2014-09-21T15:25:00,2014-09-21T15:25:00,,Partner,Transfer
+2 months,A686974,Cat,Russian Blue Mix,Blue,2014-06-29T00:00:00,2014-09-19T19:17:00,2014-09-19T19:17:00,*Beau,,Adoption
+2 years,A673425,Other,Raccoon Mix,Gray/Black,2012-02-24T00:00:00,2014-02-28T09:57:00,2014-02-28T09:57:00,,Rabies Risk,Euthanasia
+2 months,A673816,Dog,Chihuahua Shorthair Mix,Brown/Black,2013-12-19T00:00:00,2014-03-07T18:20:00,2014-03-07T18:20:00,,,Adoption
+5 months,A686736,Cat,Domestic Shorthair Mix,Blue Tabby/White,2014-02-26T00:00:00,2014-08-27T09:00:00,2014-08-27T09:00:00,,SCRP,Transfer
+1 year,A667890,Dog,Redbone Hound/Boxer,Red/White,2012-11-24T00:00:00,2013-12-07T17:59:00,2013-12-07T17:59:00,*Dori,,Adoption
+4 months,A664767,Dog,Plott Hound/Pit Bull,Brown Brindle/White,2013-06-08T00:00:00,2013-11-05T14:22:00,2013-11-05T14:22:00,Tasha Yar,,Adoption
+2 years,A693407,Dog,Golden Retriever/Labrador Retriever,Buff,2012-12-07T00:00:00,2014-12-17T12:54:00,2014-12-17T12:54:00,*Richard,,Adoption
+4 weeks,A680107,Other,Raccoon,Gray/Black,2014-04-29T00:00:00,2014-05-30T10:12:00,2014-05-30T10:12:00,,Rabies Risk,Euthanasia
+10 months,A689821,Dog,Pit Bull Mix,Brown/White,2013-12-10T00:00:00,2014-10-20T17:22:00,2014-10-20T17:22:00,Cookie,,Return to Owner
+15 years,A690326,Cat,Domestic Shorthair Mix,Tortie,1999-10-18T00:00:00,2014-10-22T15:08:00,2014-10-22T15:08:00,Mitzy,Partner,Transfer
+10 years,A549214,Dog,Pit Bull Mix,Brown,2003-12-04T00:00:00,2013-12-03T18:15:00,2013-12-03T18:15:00,Bella,,Return to Owner
+3 years,A692370,Cat,Domestic Shorthair Mix,Brown Tabby/White,2011-11-19T00:00:00,2014-11-25T18:41:00,2014-11-25T18:41:00,,SCRP,Transfer
+4 years,A664745,Dog,Golden Retriever,Gold,2009-10-08T00:00:00,2013-10-12T16:46:00,2013-10-12T16:46:00,Melady,Partner,Transfer
+1 year,A687585,Dog,Chihuahua Shorthair Mix,Tricolor,2013-09-07T00:00:00,2014-09-13T15:24:00,2014-09-13T15:24:00,*Deacon,,Adoption
+2 years,A675068,Dog,Chihuahua Shorthair/Beagle,Tricolor,2012-03-22T00:00:00,2014-09-20T08:33:00,2014-09-20T08:33:00,Griffin,,Return to Owner
+2 years,A686063,Cat,Domestic Medium Hair Mix,Black,2012-08-16T00:00:00,2014-08-16T10:16:00,2014-08-16T10:16:00,,Suffering,Euthanasia
+2 months,A683415,Cat,Domestic Shorthair Mix,Blue Tabby/White,2014-04-18T00:00:00,2014-07-16T12:13:00,2014-07-16T12:13:00,Socks,,Adoption
+2 years,A673708,Dog,Chihuahua Shorthair Mix,Brown/White,2012-02-28T00:00:00,2014-08-20T16:19:00,2014-08-20T16:19:00,Toby,,Return to Owner
+4 years,A620178,Dog,Dogue De Bordeaux Mix,Brown/White,2010-02-14T00:00:00,2014-08-10T12:48:00,2014-08-10T12:48:00,*Melody,,Adoption
+2 months,A680129,Cat,Siamese Mix,Flame Point,2014-04-15T00:00:00,2014-07-03T17:40:00,2014-07-03T17:40:00,*Hugh,Foster,Adoption
+1 year,A680527,Dog,Labrador Retriever Mix,Black/White,2013-06-04T00:00:00,2014-07-02T14:26:00,2014-07-02T14:26:00,*Shadow,Behavior,Euthanasia
+5 months,A688995,Cat,Domestic Shorthair Mix,Brown Tabby,2014-04-27T00:00:00,2014-09-28T09:00:00,2014-09-28T09:00:00,,SCRP,Transfer
+6 years,A650349,Cat,Domestic Shorthair Mix,Tortie,2007-03-27T00:00:00,2013-12-16T14:17:00,2013-12-16T14:17:00,Ethel,Partner,Transfer
+1 year,A668323,Cat,Domestic Medium Hair Mix,Brown Tabby/White,2012-12-02T00:00:00,2013-12-03T15:47:00,2013-12-03T15:47:00,,SCRP,Transfer
+6 days,A674755,Cat,Domestic Shorthair Mix,Blue Tabby/White,2014-03-12T00:00:00,2014-03-18T11:47:00,2014-03-18T11:47:00,,Partner,Transfer
+2 months,A682053,Dog,American Staffordshire Terrier/Labrador Retriever,Black/White,2014-04-23T00:00:00,2014-06-27T17:00:00,2014-06-27T17:00:00,Ellie,,Adoption
+6 months,A675538,Dog,Beagle,Orange/White,2013-10-01T00:00:00,2014-04-09T16:16:00,2014-04-09T16:16:00,Copper,Partner,Transfer
+7 months,A662943,Cat,Domestic Shorthair Mix,Black,2013-03-10T00:00:00,2013-10-13T18:25:00,2013-10-13T18:25:00,*Harry,,Adoption
+2 months,A688717,Dog,Labrador Retriever/Border Collie,Black/White,2014-08-22T00:00:00,2014-11-08T18:00:00,2014-11-08T18:00:00,Piglet,Foster,Adoption
+5 years,A688287,Dog,Chihuahua Longhair Mix,Cream,2009-09-17T00:00:00,2014-09-17T14:28:00,2014-09-17T14:28:00,,Suffering,Euthanasia
+1 month,A679310,Cat,Domestic Shorthair Mix,Blue/White,2014-05-17T00:00:00,2014-07-03T08:00:00,2014-07-03T08:00:00,,In Foster,Died
+1 month,A686398,Dog,Plott Hound Mix,Black/Brown Brindle,2014-06-29T00:00:00,2014-08-21T15:37:00,2014-08-21T15:37:00,,Partner,Transfer
+6 months,A692931,Dog,Chihuahua Shorthair Mix,Tricolor,2014-05-28T00:00:00,2014-12-03T12:00:00,2014-12-03T12:00:00,Lola,,Adoption
+3 months,A679894,Dog,Pointer Mix,Brown/White,2014-02-28T00:00:00,2014-06-03T12:23:00,2014-06-03T12:23:00,,Partner,Transfer
+2 years,A680242,Cat,Domestic Shorthair Mix,Brown Tabby,2012-05-31T00:00:00,2014-06-19T19:09:00,2014-06-19T19:09:00,*Darwen,SCRP,Transfer
+7 years,A674318,Dog,Dachshund Mix,Brown,2007-03-11T00:00:00,2014-03-15T19:06:00,2014-03-15T19:06:00,,Partner,Transfer
+2 months,A682044,Cat,Domestic Shorthair Mix,Calico,2014-05-19T00:00:00,2014-07-26T16:51:00,2014-07-26T16:51:00,*Lizzy,,Adoption
+5 years,A690586,Dog,Chihuahua Longhair Mix,White,2009-10-22T00:00:00,2014-10-26T18:09:00,2014-10-26T18:09:00,,,Adoption
+1 year,A681995,Other,Raccoon,Gray/Black,2013-06-22T00:00:00,2014-06-22T16:47:00,2014-06-22T16:47:00,,Suffering,Euthanasia
+1 year,A675411,Other,Bat Mix,Brown,2013-03-27T00:00:00,2014-03-27T11:29:00,2014-03-27T11:29:00,,Rabies Risk,Euthanasia
+4 months,A665383,Dog,German Shepherd Mix,Black/Tan,2013-06-19T00:00:00,2013-10-30T16:23:00,2013-10-30T16:23:00,Indica,,Adoption
+1 year,A673498,Dog,Rat Terrier/Dachshund,White/Black,2013-02-25T00:00:00,2014-03-07T12:16:00,2014-03-07T12:16:00,*Jasper,Partner,Transfer
+2 years,A667357,Cat,Domestic Shorthair Mix,Brown Tabby/White,2011-11-16T00:00:00,2013-11-18T15:36:00,2013-11-18T15:36:00,Kit Tay,SCRP,Transfer
+3 weeks,A679451,Cat,Domestic Shorthair Mix,Blue Tabby,2014-04-29T00:00:00,2014-05-21T12:35:00,2014-05-21T12:35:00,,Partner,Transfer
+2 years,A682667,Dog,Cairn Terrier/Miniature Schnauzer,Black/White,2012-01-01T00:00:00,2014-07-06T13:13:00,2014-07-06T13:13:00,,,Adoption
+4 years,A630530,Dog,Yorkshire Terrier Mix,Black/Tan,2010-06-24T00:00:00,2014-09-27T18:03:00,2014-09-27T18:03:00,Sasha,,Adoption
+3 years,A691355,Dog,Boxer/Labrador Retriever,Black,2011-11-03T00:00:00,2014-11-04T08:13:00,2014-11-04T08:13:00,Jonny Cash,Rabies Risk,Euthanasia
+13 years,A318500,Dog,German Shepherd Mix,Tan,2001-08-18T00:00:00,2014-10-08T16:13:00,2014-10-08T16:13:00,Tiger,,Return to Owner
+2 years,A677426,Dog,Chihuahua Shorthair Mix,Tan,2012-04-25T00:00:00,2014-07-14T19:28:00,2014-07-14T19:28:00,*Taco,,Adoption
+2 years,A635991,Dog,Pit Bull Mix,Black/White,2011-08-30T00:00:00,2013-10-14T15:51:00,2013-10-14T15:51:00,Kane,,Return to Owner
+1 year,A681101,Cat,Domestic Shorthair Mix,Brown Tabby,2013-06-12T00:00:00,2014-06-19T14:36:00,2014-06-19T14:36:00,Spaghetti,Partner,Transfer
+1 month,A688553,Cat,Domestic Medium Hair,Brown Tabby/White,2014-08-20T00:00:00,2014-10-20T11:39:00,2014-10-20T11:39:00,Abby,Foster,Adoption
+4 months,A682423,Dog,Labrador Retriever/Australian Kelpie,Black/Brown,2014-02-12T00:00:00,2014-07-04T18:42:00,2014-07-04T18:42:00,,Partner,Transfer
+2 years,A673755,Dog,Pit Bull Mix,Chocolate/White,2012-02-01T00:00:00,2014-03-08T17:42:00,2014-03-08T17:42:00,Mr. Johnson,,Return to Owner
+3 months,A683200,Cat,Domestic Shorthair Mix,Orange Tabby/White,2014-05-24T00:00:00,2014-08-29T13:22:00,2014-08-29T13:22:00,Brody,,Adoption
+3 weeks,A678051,Cat,Domestic Shorthair,Brown Tabby,2014-04-11T00:00:00,2014-05-03T16:15:00,2014-05-03T16:15:00,,Partner,Transfer
+2 years,A683861,Dog,Dutch Shepherd Mix,Brown Brindle,2012-07-16T00:00:00,2014-07-21T11:21:00,2014-07-21T11:21:00,,Partner,Transfer
+2 years,A666516,Dog,American Pit Bull Terrier Mix,Brown/White,2011-11-02T00:00:00,2013-11-08T15:55:00,2013-11-08T15:55:00,,Partner,Transfer
+2 years,A678645,Other,Raccoon Mix,Black,2012-05-11T00:00:00,2014-05-13T15:17:00,2014-05-13T15:17:00,,,Relocate
+1 year,A691485,Dog,Boxer/Pit Bull,Tricolor,2013-05-05T00:00:00,2014-12-07T16:00:00,2014-12-07T16:00:00,*Twyla,,Adoption
+2 months,A676804,Cat,Domestic Shorthair Mix,Black/White,2014-03-20T00:00:00,2014-05-24T09:17:00,2014-05-24T09:17:00,,Foster,Adoption
+12 years,A669195,Dog,Boxer/Doberman Pinsch,Red/Brown,2001-12-16T00:00:00,2013-12-16T18:43:00,2013-12-16T18:43:00,Mimi,Suffering,Euthanasia
+3 years,A664756,Dog,Chihuahua Shorthair Mix,White/Tan,2010-10-08T00:00:00,2013-10-13T17:17:00,2013-10-13T17:17:00,Gucci,,Adoption
+2 years,A691600,Dog,Greyhound Mix,Brown Brindle,2012-12-07T00:00:00,2014-12-07T12:02:00,2014-12-07T12:02:00,Gabi,,Adoption
+9 months,A673355,Dog,Border Collie/Labrador Retriever,Black/White,2013-05-22T00:00:00,2014-03-01T14:33:00,2014-03-01T14:33:00,,,Adoption
+6 months,A674189,Dog,Chihuahua Shorthair Mix,Tan/White,2013-09-09T00:00:00,2014-03-13T19:04:00,2014-03-13T19:04:00,Kibbles,,Adoption
+2 months,A691496,Cat,Domestic Shorthair Mix,Tortie,2014-09-20T00:00:00,2014-12-11T19:07:00,2014-12-11T19:07:00,*Juliet,Foster,Adoption
+11 months,A663957,Dog,Siberian Husky/German Shepherd,Buff,2012-10-27T00:00:00,2013-10-02T17:47:00,2013-10-02T17:47:00,,,Adoption
+3 years,A682058,Other,Bat Mix,Brown,2011-06-23T00:00:00,2014-06-23T16:48:00,2014-06-23T16:48:00,,Rabies Risk,Euthanasia
+1 year,A665893,Cat,Domestic Shorthair Mix,Orange Tabby,2013-05-09T00:00:00,2014-09-05T16:18:00,2014-09-05T16:18:00,Joey,,Return to Owner
+15 years,A691626,Cat,Domestic Shorthair Mix,Brown Tabby/White,1999-11-07T00:00:00,2014-11-07T15:51:00,2014-11-07T15:51:00,Raja,Suffering,Euthanasia
+2 years,A665961,Dog,Anatol Shepherd Mix,Tricolor,2011-10-25T00:00:00,2013-10-29T16:00:00,2013-10-29T16:00:00,,Partner,Transfer
+4 years,A664941,Dog,Pit Bull Mix,Red/White,2009-10-11T00:00:00,2013-10-12T18:14:00,2013-10-12T18:14:00,Tequila,,Return to Owner
+4 months,A672194,Cat,Domestic Shorthair Mix,Brown Tabby,2014-01-29T00:00:00,2014-06-03T14:46:00,2014-06-03T14:46:00,*Chestnut,Foster,Adoption
+1 year,A690804,Cat,Domestic Shorthair Mix,Orange Tabby,2013-10-26T00:00:00,2014-10-27T09:00:00,2014-10-27T09:00:00,,SCRP,Transfer
+1 year,A666538,Dog,Chihuahua Shorthair Mix,Brown/Black,2012-11-03T00:00:00,2013-11-13T16:35:00,2013-11-13T16:35:00,Pasco,,Return to Owner
+1 year,A671534,Cat,Snowshoe,Seal Point/White,2013-01-26T00:00:00,2014-03-31T18:14:00,2014-03-31T18:14:00,Stella,,Adoption
+9 years,A667951,Cat,Domestic Shorthair Mix,Black/White,2004-11-25T00:00:00,2014-01-05T14:31:00,2014-01-05T14:31:00,Duncan,,Adoption
